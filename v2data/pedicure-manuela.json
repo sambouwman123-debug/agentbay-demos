@@ -1,0 +1,42 @@
+{
+ "slug": "pedicure-manuela",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Pedicure%20Manuela%20Kristalplein%2039%20Delft",
+ "maps_name": "Pedicure Manuela",
+ "maps_category": "Pedicure",
+ "address": "Kristalplein 39, 2614TX Delft",
+ "phone_maps": "06 24310296",
+ "rating": "4,9",
+ "rating_count": 47,
+ "reviews": [
+  {
+   "text": "Weer heel fijn geholpen. Manuela is zeer deskundig.",
+   "name": "Kitty",
+   "stars": 5
+  },
+  {
+   "text": "Heel professioneel\nZeer vriendelijk en goede sfeer\nIk voel me altijd op mijn gemaak.\nAltijd welkom met een heerlijk bakkie koffie/capucino",
+   "name": "Fred",
+   "stars": 5
+  },
+  {
+   "text": "Geen klagen Alles was zoals verwacht Top",
+   "name": "Ted",
+   "stars": 5
+  },
+  {
+   "text": "Was weer heel goed en professioneel!",
+   "name": "Van",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1423/coverImage/n-6qDObxJlBLXye1yJ0Bag9-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1423/coverImage/n-6qDObxJlBLXye1yJ0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1423/marketingImages/n-6qDObxJ4mwWG7qdP0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1423/marketingImages/n-6qDObxJ4mwOqXneN0Bag9-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1423/marketingImages/n-6qDObxJ4mwWG7qdP0Bag9-lg--opt"
+}

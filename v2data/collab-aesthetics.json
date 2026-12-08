@@ -1,0 +1,39 @@
+{
+ "slug": "collab-aesthetics",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Collab%20Aesthetics%20Scheepstimmermanslaan%209a%20Rotterdam",
+ "maps_name": "Collab Aesthetics",
+ "maps_category": "Schoonheidssalon",
+ "address": "Scheepstimmermanslaan 9a, 3016AC Rotterdam",
+ "phone_maps": "010 8084645",
+ "rating": "4,9",
+ "rating_count": 64,
+ "reviews": [
+  {
+   "text": "Zeer professionele en klantvriendelijke kliniek met fantastische resultaten!",
+   "name": "Claudia",
+   "stars": 5
+  },
+  {
+   "text": "Fantastic as always!!!",
+   "name": "Sharon",
+   "stars": 5
+  },
+  {
+   "text": "I did two peeling facials and an exilis treatment with Jessica and both proved to serve my skin well! First, the space is very clean and inviting. You feel at ease once you enter the clinic. Then, Jessica will make sure to understand your skin concerns first and later ensure you understand what treatment you are getting into. \n\nThe exilis treatment really worked for me. Fine lines around the eyes improved significantly after 8 weeks! Highly recommended!",
+   "name": "Tina",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/715/coverImage/n-vP2GbyYGmxREq7zabR4pX-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/715/coverImage/n-vP2GbyYGmxREq7zabR4pX-lg--opt",
+  "https://salonkee.cloud/nl/data/715/marketingImages/n-vP2GbyYGmx5wRgmabR4pX-lg--opt",
+  "https://salonkee.cloud/nl/data/715/marketingImages/n-vP2GbyYGmxRYxwpabR4pX-lg--opt",
+  "https://salonkee.cloud/nl/data/715/marketingImages/n-vP2GbyYGmxR2X3kJbR4pX-lg--opt",
+  "https://salonkee.cloud/nl/data/715/marketingImages/n-vP2GbyYGmxRLqBrjbR4pX-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/715/marketingImages/n-vP2GbyYGmx5wRgmabR4pX-lg--opt"
+}

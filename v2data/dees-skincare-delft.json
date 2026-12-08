@@ -1,0 +1,45 @@
+{
+ "slug": "dees-skincare-delft",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dees%20Skincare%20Delft%20Nieuwe%20Langendijk%2049%20Delft",
+ "maps_name": "Dees Skincare Delft",
+ "maps_category": "Schoonheidssalon",
+ "address": "Nieuwe Langendijk 49, 2611VJ Delft",
+ "phone_maps": "015 8890125",
+ "rating": "4,9",
+ "rating_count": 40,
+ "reviews": [
+  {
+   "text": "Fantastiche eerst behandeling , profesioneel en super gezellig gehad herlijk ontspannen thuis gekomen !",
+   "name": "anja",
+   "stars": 5
+  },
+  {
+   "text": "Leuke salon met heel persoonlijke behandeling, met veel aandacht en heel deskundig advies.",
+   "name": "Geertje",
+   "stars": 5
+  },
+  {
+   "text": "Top, heerlijke behandelingen!!",
+   "name": "carolina",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/535/coverImage/n-dx7W8zaXxarJkGyYbOQoV-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/535/coverImage/n-dx7W8zaXxarJkGyYbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmxldRQ2bOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmQNBglebOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaXxa4e7YpRbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmmp4NjQbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRm7wpJMNbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmmAXNYNbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmmjkq1QbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRm7Xp6eNbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaXxa4PmyLnbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmkWwoBnbOQoV-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/535/marketingImages/n-dx7W8zaQRmxldRQ2bOQoV-lg--opt"
+}

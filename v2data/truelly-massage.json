@@ -1,0 +1,43 @@
+{
+ "slug": "truelly-massage",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Truelly%20Massage%20Edisonstraat%203P%20Zoetermeer",
+ "maps_name": "Truelly Massage",
+ "maps_category": "Massagesalon",
+ "address": "Edisonstraat 3P, 2723RS Zoetermeer",
+ "phone_maps": "06 21830835",
+ "rating": "5",
+ "rating_count": 33,
+ "reviews": [
+  {
+   "text": "Fijne sfeer, heerlijke maar vooral goede massage.",
+   "name": "Irene",
+   "stars": 5
+  },
+  {
+   "text": "Als je bent geweest wil je weer terug zo fijn is het.",
+   "name": "John",
+   "stars": 5
+  },
+  {
+   "text": "Het was een heerlijke ervaring. Heel erg bedankt!",
+   "name": "Naomi",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijke massage voor iedereen aan te raden",
+   "name": "monique",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1015/coverImage/n-P4JL81pqWRr67EzwbzwXk-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1015/coverImage/n-P4JL81pqWRr67EzwbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1015/marketingImages/n-P4JL81pqWYGXJ6QjbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1015/marketingImages/n-P4JL81pqWpr6e6a2bzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1015/marketingImages/n-P4JL81pqWpaXJGjwbzwXk-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1015/marketingImages/n-P4JL81pqWYGXJ6QjbzwXk-lg--opt"
+}
