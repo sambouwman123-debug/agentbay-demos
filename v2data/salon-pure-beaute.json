@@ -1,0 +1,55 @@
+{
+ "slug": "salon-pure-beaute",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Salon%20Pure%20Beaut%C3%A9%20De%20Kempenaerpark%204%20Nieuwegein",
+ "maps_name": "Salon Pure Beauté",
+ "maps_category": "Schoonheidssalon",
+ "address": "De Kempenaerpark 4, 3437 JE Nieuwegein",
+ "phone_maps": "06 15639457",
+ "rating": "4,9",
+ "rating_count": 254,
+ "reviews": [
+  {
+   "text": "Ik ben ontzettend tevreden over deze schoonheidssalon! Je wordt vriendelijk ontvangen, er wordt goed naar je wensen geluisterd en je voelt je meteen op je gemak. Er wordt professioneel en met veel zorg gewerkt, en het resultaat is prachtig.",
+   "name": "Antoinette",
+   "stars": 5
+  },
+  {
+   "text": "Samantha is de enige die ik mijn wenkbrauwen toevertrouw! Keer op keer weer strak vakwerk en dan ook nog eens vol gezelligheid. Je voelt je er gewoon thuis.",
+   "name": "Shelly",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al jaren bij Samantha en ben elke keer weer blij met het resultaat. Ze neemt de tijd voor je en je bent pas klaar als zij zelf ook tevreden is.",
+   "name": "Britta",
+   "stars": 5
+  },
+  {
+   "text": "Samantha weet veel over huid en producten en is op de hoogte van nieuwe ontwikkelingen. Ik ga graag voor een fijne en goede gezichtsbehandeling. Zeer tevreden.",
+   "name": "Anja",
+   "stars": 5
+  },
+  {
+   "text": "Sofie is professioneel en sympathiek! Uitstekend!",
+   "name": "Martine",
+   "stars": 5
+  },
+  {
+   "text": "Was heerlijk, voel me heel fijn.",
+   "name": "Dorie",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/981/coverImage/n-ADzJbodrL7G6rVrY8OwL5-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/981/coverImage/n-ADzJbodrL7G6rVrY8OwL5-sm--opt",
+  "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx9lzoD28OwL5-sm--opt",
+  "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx9e5lJ58OwL5-sm--opt",
+  "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx1AaAzE8OwL5-sm--opt",
+  "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx1OGeya8OwL5-sm--opt",
+  "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx1xqWRy8OwL5-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/981/marketingImages/n-ADzJbodgGx9lzoD28OwL5-sm--opt"
+}

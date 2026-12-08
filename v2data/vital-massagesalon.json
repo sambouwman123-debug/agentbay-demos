@@ -1,0 +1,55 @@
+{
+ "slug": "vital-massagesalon",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Vital%20Massagesalon%20Burgemeester%20de%20Bru%C3%AFnelaan%2050A%20Zwijndrecht",
+ "maps_name": "Vital Massagesalon",
+ "maps_category": "Schoonheidssalon",
+ "address": "Burgemeester de Bruïnelaan 50A, 3331 AG Zwijndrecht",
+ "phone_maps": "06 51652544",
+ "rating": "4,9",
+ "rating_count": 237,
+ "reviews": [
+  {
+   "text": "Altijd fijne behandeling bij Vital! Er wordt goed naar je wensen geluisterd en elke keer ga je volledig ontspannen naar huis! Enorme aanrader!",
+   "name": "Annelies",
+   "stars": 5
+  },
+  {
+   "text": "Fijne massagesalon. Hele lieve vrouwen, goede massages. Netjes en schoon, prettige sfeer. Je wordt er heel vriendelijk ontvangen.",
+   "name": "anita",
+   "stars": 5
+  },
+  {
+   "text": "We komen er inmiddels vier jaar en kijken er nog steeds naar uit voor ons maandelijks verwenmoment. Wij genieten van een duomassage. Echt een aanrader.",
+   "name": "Peter",
+   "stars": 5
+  },
+  {
+   "text": "Mooie salon, voor het eerst geweest, professionele en fantastische massage mogen ontvangen. Voelde geweldig! Nieuwe afspraak staat.",
+   "name": "Renate",
+   "stars": 5
+  },
+  {
+   "text": "Het was een erg goede massage. Ik ben zeer tevreden. Het personeel is professioneel. Ik kom graag terug.",
+   "name": "Ewa",
+   "stars": 5
+  },
+  {
+   "text": "Fijne ontspannende nek-, schouder- en rugmassage. Volgende afspraak is al ingepland!",
+   "name": "Pam",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/871/coverImage/n-q3nWbaAD9rvavNPMbz1pN-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/871/coverImage/n-q3nWbaAD9rvavNPMbz1pN-sm--opt",
+  "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvJZZRnbz1pN-sm--opt",
+  "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvEVAAwbz1pN-sm--opt",
+  "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvRLP4Mbz1pN-sm--opt",
+  "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvLVEGWbz1pN-sm--opt",
+  "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvv6RBobz1pN-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/871/marketingImages/n-q3nWbaAD9rvJZZRnbz1pN-sm--opt"
+}

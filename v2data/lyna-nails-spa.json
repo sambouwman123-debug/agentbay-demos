@@ -1,0 +1,53 @@
+{
+ "slug": "lyna-nails-spa",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Lyna%20Nails%20Spa%20Hoogeindsestraat%2015%20Tiel",
+ "maps_name": "Lyna Nails Spa",
+ "maps_category": "Nagelstudio",
+ "address": "Hoogeindsestraat 15, 4001 AA Tiel",
+ "phone_maps": "06 45333388",
+ "rating": "4,5",
+ "rating_count": 420,
+ "reviews": [
+  {
+   "text": "Al jaren klant en heel erg tevreden!",
+   "name": "Fiona",
+   "stars": 5
+  },
+  {
+   "text": "Met dank aan de meisjes die in deze salon werken. Ik ben erg blij met de manicure en pedicure, de meisjes werken zorgvuldig en snel.",
+   "name": "natali",
+   "stars": 5
+  },
+  {
+   "text": "Handen en voeten altijd mooi resultaat, en koffie gehad!",
+   "name": "Karin",
+   "stars": 5
+  },
+  {
+   "text": "Altijd super blij met de behandeling van Lisa!",
+   "name": "Maud",
+   "stars": 5
+  },
+  {
+   "text": "Altijd prima geholpen en mooie nagels!",
+   "name": "Marjan",
+   "stars": 5
+  },
+  {
+   "text": "Ben altijd tevreden met Phoebe. Secuur en met zachte handen verzorgt ze mijn voeten.",
+   "name": "Sabine",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/398/coverImage/n-XVRyK94N7eNwjGmw0AWZm-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/398/coverImage/n-XVRyK94N7eNwjGmw0AWZm-sm--opt",
+  "https://salonkee.cloud/nl/data/398/marketingImages/n-XVRyK94N7ep6kZ5j0AWZm-sm--opt",
+  "https://salonkee.cloud/nl/data/398/marketingImages/n-XVRyK94N7epVjWjL0AWZm-sm--opt",
+  "https://salonkee.cloud/nl/data/398/marketingImages/n-XVRyK94N7epoGd6y0AWZm-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/398/marketingImages/n-XVRyK94N7ep6kZ5j0AWZm-sm--opt"
+}

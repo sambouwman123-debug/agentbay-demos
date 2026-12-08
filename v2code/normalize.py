@@ -6,7 +6,7 @@ import sites_bouw as S
 def strip(s): return re.sub('<[^>]+>', '', s or '').strip()
 
 # ---------- category detection ----------
-BEAUTY_W = ['pedicure','nagel','nail','wimper','lash','beauty','schoonheid','huid','skin','spa','esthique','glow','brow']
+BEAUTY_W = ['pedicure','nagel','nail','wimper','lash','beaut','schoonheid','huid','skin','spa','esthique','glow','brow','massage','wellness']
 KAP_W = ['barb','kapsalon','kapper','hair','haar','hip-man','walid-style','styling']
 TUIN_W = ['hovenier','tuin','garden','groen']
 DIER_W = ['trim','hond','paw','dog']

@@ -1,0 +1,55 @@
+{
+ "slug": "mila-nagelstudio",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Mila%20Nagelstudio%20Waterloostraat%2027%20Oosterhout",
+ "maps_name": "Mila Nagelstudio",
+ "maps_category": "Nagelstudio",
+ "address": "Waterloostraat 27, 4901 EM Oosterhout",
+ "phone_maps": "06 43619068",
+ "rating": "4,5",
+ "rating_count": 143,
+ "reviews": [
+  {
+   "text": "Fijne en gezellige nagelsalon. Ze nemen de tijd, werken heel netjes én ze zijn lief en gezellig. Het resultaat is altijd prachtig.",
+   "name": "Simone",
+   "stars": 5
+  },
+  {
+   "text": "Het resultaat is altijd goed en de sfeer ook. Ria en Mila zijn super.",
+   "name": "Diana",
+   "stars": 5
+  },
+  {
+   "text": "Erg blij met het resultaat. Aardige en kundige nagelstylistes.",
+   "name": "Inge",
+   "stars": 5
+  },
+  {
+   "text": "Voor het eerst hier geweest, super tevreden. Ik ga zeker weer terug.",
+   "name": "Karian",
+   "stars": 5
+  },
+  {
+   "text": "Zijn vriendelijk en werken netjes voor een redelijke prijs.",
+   "name": "Patries",
+   "stars": 5
+  },
+  {
+   "text": "Vakkundig en vriendelijk geholpen. Dank je wel.",
+   "name": "Diana",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/452/coverImage/n-vdLr0JE3XllnOzzd86EMz-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/452/coverImage/n-vdLr0JE3XllnOzzd86EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XlM34joP86EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XlM1PZAM86EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XlMj1MeX86EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XlMMzLg686EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XllZoPxP86EMz-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/452/marketingImages/n-vdLr0JE3XlM34joP86EMz-sm--opt"
+}
