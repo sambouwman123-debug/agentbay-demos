@@ -1,0 +1,54 @@
+{
+ "slug": "skinboss-huidinstituut",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Skinboss%20huidinstituut%20Zandstraat%20118%20Beneden-Leeuwen",
+ "maps_name": "Skinboss huidinstituut",
+ "maps_category": "Schoonheidssalon",
+ "address": "Zandstraat 118, 6658 CX Beneden-Leeuwen",
+ "phone_maps": "06 51178386",
+ "rating": "4,9",
+ "rating_count": 21,
+ "reviews": [
+  {
+   "text": "Ik ben weer heerlijk vertroeteld!",
+   "name": "Daphne",
+   "stars": 5
+  },
+  {
+   "text": "Fijne salon\nUitstekende behandeling\nLieve eigenaresse",
+   "name": "Elly",
+   "stars": 5
+  },
+  {
+   "text": "Ze is een toppertje. Profesioneel en aandacht staat hoog in het vaandel.\nIk ben er reuze blij mee.\nLieve groet Karin vl.",
+   "name": "Karin",
+   "stars": 5
+  },
+  {
+   "text": "Fijne behandeling gehad bij Esmee. Een professionele vakvrouw die haar behandelingen uitvoert met veel passie en expertise.",
+   "name": "Rianne",
+   "stars": 5
+  },
+  {
+   "text": "Super mooi en snel gedaam. Blij mee. En leuk gesprek gehad.",
+   "name": "Manuela",
+   "stars": 5
+  },
+  {
+   "text": "Hele fijne ontvangst en meteen een goed contact en vertrouwd gesprek. Heerlijke behandeling 🙏🙏",
+   "name": "Judith",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/419/coverImage/n-k1yVK4q2ELdlPra7bNYLw-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/419/coverImage/n-k1yVK4q2ELdlPra7bNYLw-lg--opt",
+  "https://salonkee.cloud/nl/data/419/marketingImages/n-k1yVK4q1qDP7qJRpbNYLw-lg--opt",
+  "https://salonkee.cloud/nl/data/419/marketingImages/n-k1yVK4q1qD7WrndabNYLw-lg--opt",
+  "https://salonkee.cloud/nl/data/419/marketingImages/n-k1yVK4q2EL2OnxQRbNYLw-lg--opt",
+  "https://salonkee.cloud/nl/data/419/marketingImages/n-k1yVK4q1qD3lODa7bNYLw-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/419/marketingImages/n-k1yVK4q1qDP7qJRpbNYLw-lg--opt"
+}

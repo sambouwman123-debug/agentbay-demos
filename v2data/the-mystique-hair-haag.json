@@ -1,0 +1,48 @@
+{
+ "slug": "the-mystique-hair-haag",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Mystique%20Hair%20Laan%20van%20Meerdervoort%20285%20Den%20Haag",
+ "maps_name": "The Mystique Hair",
+ "maps_category": "Haarsalon",
+ "address": "Laan van Meerdervoort 285, 2563 AE Den Haag",
+ "phone_maps": "070 3637088",
+ "rating": "5",
+ "rating_count": 31,
+ "reviews": [
+  {
+   "text": "Het was mijn eerste keer bij The Mystique Hair. De ontvangst was fijn en ben super blij met het eindresultaat. Je merkt dat het professionals zijn.",
+   "name": "Shivania",
+   "stars": 5
+  },
+  {
+   "text": "I received a warm welcome and excellent service. My haircut turned out just as I wanted, and I left the salon feeling happy. Thank you, Ms. Nurcan and Mr. Derda!",
+   "name": "Patrick",
+   "stars": 5
+  },
+  {
+   "text": "Een fijne kapper. Derda is echt professioneel en denkt met je mee. Weer een frisse coupe! Ik kom zeker terug.",
+   "name": "Saskia",
+   "stars": 5
+  },
+  {
+   "text": "Fijne sfeer en er wordt goed geluisterd. De kwaliteit van de behandeling is uitstekend! Ik kom zeker terug.",
+   "name": "Nora",
+   "stars": 5
+  },
+  {
+   "text": "Super fijne kapper. Heel professioneel en vriendelijk. Ik ga de volgende keer weer hier naartoe.",
+   "name": "Joep",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1027/coverImage/n-mGAwbPxk31YYJYlJbXp54-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1027/coverImage/n-mGAwbPxk31YYJYlJbXp54-lg--opt",
+  "https://salonkee.cloud/nl/data/1027/marketingImages/n-mGAwbPxk31Y46MvdbXp54-lg--opt",
+  "https://salonkee.cloud/nl/data/1027/marketingImages/n-mGAwbPxk31XjM67kbXp54-lg--opt",
+  "https://salonkee.cloud/nl/data/1027/marketingImages/n-mGAwbPxk31BWoOpdbXp54-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1027/marketingImages/n-mGAwbPxk31Y46MvdbXp54-lg--opt"
+}

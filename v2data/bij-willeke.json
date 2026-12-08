@@ -1,0 +1,48 @@
+{
+ "slug": "bij-willeke",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Bij%20Willeke%20Gruttodonk%201%20Veghel",
+ "maps_name": "Bij Willeke",
+ "maps_category": "Haarsalon",
+ "address": "Gruttodonk 1, 5467 AP Veghel",
+ "phone_maps": "06 15559341",
+ "rating": "5",
+ "rating_count": 46,
+ "reviews": [
+  {
+   "text": "Super fijn bij Willeke",
+   "name": "Coen",
+   "stars": 5
+  },
+  {
+   "text": "Goede en vriendelijke kapster.",
+   "name": "Fien",
+   "stars": 5
+  },
+  {
+   "text": "Ik ga al jaren naar Willeke en ben altijd tevreden",
+   "name": "Edel",
+   "stars": 5
+  },
+  {
+   "text": "vakwerk. Tevens zeer vriendelijk personeel.",
+   "name": "p.",
+   "stars": 5
+  },
+  {
+   "text": "Een bezoek aan Willeke is altijd fijn, ze is een fijne goede kapster waar ik al vele jaren kom en steeds vrolijk naar huis ga wanneer ik er ben geweest",
+   "name": "Tonny",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/700/coverImage/n-d7z60vx73YBw7X6DbVYjL-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/700/coverImage/n-d7z60vx73YBw7X6DbVYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/700/marketingImages/n-d7z60vx73YWyPoxrbVYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/700/marketingImages/n-d7z60vx73YWlkRGDbVYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/700/marketingImages/n-d7z60vx73YBRdv6AbVYjL-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/700/marketingImages/n-d7z60vx73YWyPoxrbVYjL-lg--opt"
+}

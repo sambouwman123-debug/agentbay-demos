@@ -1,0 +1,43 @@
+{
+ "slug": "hair-by-soof-kamerik",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Hair%20by%20Soof%20Van%20Teylingenweg%2067%20Kamerik",
+ "maps_name": "Hair by Soof",
+ "maps_category": "Haarsalon",
+ "address": "Van Teylingenweg 67, 3471GD Kamerik",
+ "phone_maps": "06 28217461",
+ "rating": "4,8",
+ "rating_count": 41,
+ "reviews": [
+  {
+   "text": "Heel fijn advies van Soof met een mooi eindresultaat!",
+   "name": "Lianne",
+   "stars": 5
+  },
+  {
+   "text": "Gewoon een goede kapsalon",
+   "name": "Ottolien",
+   "stars": 5
+  },
+  {
+   "text": "Gister kwamen we met onze dochter Dewi voor de tweede keer naar Sophie. Helaas vond Dewi het heel spannend en moest ze huilen. Sophie bleef heel rustig en hielp ons om Dewi te laten wennen. Na wat gespeeld te hebben heeft Dewi heel ontspannen de knipbeurt uitgezeten. Heel fijn dat we geen druk voelden vanuit Sophie en dat zij vanuit haar ervaring tips kon geven!",
+   "name": "Beaudine",
+   "stars": 5
+  },
+  {
+   "text": "Prima kapster, heel goed geknipt,  en blijf hier graag komen.",
+   "name": "a.",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1492/coverImage/n-z3mW0ZXqVB1BqgP1byXjx-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1492/coverImage/n-z3mW0ZXqVB1BqgP1byXjx-lg--opt",
+  "https://salonkee.cloud/nl/data/1492/marketingImages/n-z3mW0ZXq5EnloQ43byXjx-lg--opt",
+  "https://salonkee.cloud/nl/data/1492/marketingImages/n-z3mW0ZXq5EMglvzWbyXjx-lg--opt",
+  "https://salonkee.cloud/nl/data/1492/marketingImages/n-z3mW0ZXq5E7EBL43byXjx-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1492/marketingImages/n-z3mW0ZXq5EnloQ43byXjx-lg--opt"
+}

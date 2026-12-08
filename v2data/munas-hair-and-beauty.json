@@ -1,0 +1,45 @@
+{
+ "slug": "munas-hair-and-beauty",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Muna%27s%20Hair%20%26%20Beauty%20Zuiddijk%2055%20Zaandam",
+ "maps_name": "Muna's Hair & Beauty",
+ "maps_category": "Haarsalon",
+ "address": "Zuiddijk 55, 1501 CB Zaandam",
+ "phone_maps": "075 7717143",
+ "rating": "5",
+ "rating_count": 140,
+ "reviews": [
+  {
+   "text": "Mijn kapster for life!!!\nThank you, always!",
+   "name": "Eva",
+   "stars": 5
+  },
+  {
+   "text": "Altijd vriendelijk, altijd meedenkend maar ook goed advies! Bij Muna ga je altijd mooier naar huis! 🥰",
+   "name": "Caro",
+   "stars": 5
+  },
+  {
+   "text": "10 out of 10 meer hoeft er niet bij.",
+   "name": "Samantha",
+   "stars": 5
+  },
+  {
+   "text": "Zoals altijd ben ik mega tevreden na mijn bezoek bij Muna’s Hair & Beauty. De dames zijn vriendelijk en erg kundig in hun vak. Mijn haar is precies geworden zoals ik voor ogen had. Zeker aan aanrader!",
+   "name": "Noura",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1019/coverImage/n-GejQ0VX3jnVpwBpjbdr41-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1019/coverImage/n-GejQ0VX3jnVpwBpjbdr41-lg--opt",
+  "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3jywZqQ3Xbdr41-lg--opt",
+  "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3jyM7RGymbdr41-lg--opt",
+  "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3jyjW2BXlbdr41-lg--opt",
+  "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3j432WWaobdr41-lg--opt",
+  "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3j74AR1Wgbdr41-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1019/marketingImages/n-GejQ0VX3jywZqQ3Xbdr41-lg--opt"
+}

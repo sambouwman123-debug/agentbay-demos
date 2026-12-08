@@ -1,0 +1,43 @@
+{
+ "slug": "haarsalon-sisi",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Hairsalon%20Sisi%20Amsterdamsestraatweg%20296%20A%20Utrecht",
+ "maps_name": "Hairsalon Sisi",
+ "maps_category": "Haarsalon",
+ "address": "Amsterdamsestraatweg 296 A, 3551 CS Utrecht",
+ "phone_maps": "06 48234820",
+ "rating": "4,9",
+ "rating_count": 84,
+ "reviews": [
+  {
+   "text": "Er is nog geen kapper die SiSi kan evenaren ! De beste kapper …",
+   "name": "Dina",
+   "stars": 5
+  },
+  {
+   "text": "Zijn profesioneel..Sysy zij de beste😉",
+   "name": "Maria",
+   "stars": 5
+  },
+  {
+   "text": "Zoals altijd, meer dan tevreden 🤎✨",
+   "name": "Chantilly",
+   "stars": 5
+  },
+  {
+   "text": "Weer heel tevreden weggegaan. SiSi heeft weer mooi highlights bij me gezet. Topper is ze!!",
+   "name": "Angela",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1244/coverImage/n-d7z60vBlMk3k4GPB0VYjL-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1244/coverImage/n-d7z60vBlMk3k4GPB0VYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/1244/marketingImages/n-d7z60vBlMkM55Vzn0VYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/1244/marketingImages/n-d7z60vBlMkMMP4Or0VYjL-lg--opt",
+  "https://salonkee.cloud/nl/data/1244/marketingImages/n-d7z60vBlMkn4oden0VYjL-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1244/marketingImages/n-d7z60vBlMkM55Vzn0VYjL-lg--opt"
+}
