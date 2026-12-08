@@ -1,0 +1,51 @@
+{
+ "slug": "sis-clinics",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=SIS%20Clinics%20Fluitersstraat%201%20Veenendaal",
+ "maps_name": "SIS Clinics",
+ "maps_category": "Schoonheidssalon",
+ "address": "Fluitersstraat 1, 3901 DK Veenendaal",
+ "phone_maps": "06 25070595",
+ "rating": "4,8",
+ "rating_count": 62,
+ "reviews": [
+  {
+   "text": "Ze zijn lief, meedenkend en vooral super gezellig❤️",
+   "name": "Livian",
+   "stars": 5
+  },
+  {
+   "text": "knowledgeable staff, I am highly satisfied from their laser treatment, results are amazing, they do recommend according to your skin tone, hair type and frequency of your visits",
+   "name": "ESIN",
+   "stars": 5
+  },
+  {
+   "text": "Ik ken de salon al heel lang. Vanaf het begin is het altijd prettig, vriendelijk, goede behandelingen, en een super service door alle medewerksters.\nHet maakt niet uit voor wat voor behandeling maar goede uitleg over wat ze doen. Dan kom je niet voor vreemde situaties te staan.\nIk kan iedereen deze salon aanraden.",
+   "name": "Ineke",
+   "stars": 5
+  },
+  {
+   "text": "Prettige sfeer.\nNemen de tijd voor je en geven je het gevoel dat ze er alleen voor jouw zijn.\nNagels worden vakkundig gedaan.",
+   "name": "Sieka",
+   "stars": 5
+  },
+  {
+   "text": "In 1 woordt  geweldigg👌😍",
+   "name": "Diana",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1316/coverImage/n-P4JL81pdvmlxAvOwbzwXk-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1316/coverImage/n-P4JL81pdvmlxAvOwbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvmG27wyjbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvlq5jVVwbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvlDkvnYpbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvl263Ae3bzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvlAvxqwmbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvlaPz3kwbzwXk-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1316/marketingImages/n-P4JL81pdvmG27wyjbzwXk-lg--opt"
+}

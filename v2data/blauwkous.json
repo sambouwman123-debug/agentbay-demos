@@ -1,0 +1,55 @@
+{
+ "slug": "blauwkous",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Blauwkous%20Keratine%20NDSM-Straat%20189a%20Amsterdam",
+ "maps_name": "Blauwkous Keratine",
+ "maps_category": "Haarsalon",
+ "address": "NDSM-Straat 189a, 1033NA Amsterdam",
+ "phone_maps": "06 55282767",
+ "rating": "4,9",
+ "rating_count": 82,
+ "reviews": [
+  {
+   "text": "Leuke meiden met goede producten. Mooie verhouding kwaliteit-prijs. Aan te raden!",
+   "name": "Sanne",
+   "stars": 5
+  },
+  {
+   "text": "Ik heb een keratinebehandeling gehad bij Asli en ben erg tevreden. Ze is vriendelijk en luistert goed naar je wensen. Daardoor voelde ik me meteen op mijn gemak. Mijn haar ziet er nu glad, verzorgd en gezond uit. Ik ben heel blij met het resultaat en zou haar zeker aanraden!",
+   "name": "Fatma",
+   "stars": 5
+  },
+  {
+   "text": "Ben super goed geholpen!fijne gesprekken soort thuis gevoel",
+   "name": "Houria",
+   "stars": 5
+  },
+  {
+   "text": "Alles was super super meiden, bedankt",
+   "name": "Mehtap",
+   "stars": 5
+  },
+  {
+   "text": "Je haar wordt super mooi glad, glanzend en zacht.\nHet zijn erg aardige kappers.\nOok verkopen ze fijne producten echt een aanrader.",
+   "name": "Chandra",
+   "stars": 5
+  },
+  {
+   "text": "Kan niks anders zeggen dan dat ik enorm blij ben met het resultaat!!!! Echt een fantastische ervaring bij Blauwkous. Mijn haar is in tijden niet zo mooi, glanzend en zacht geweest! De behandeling zelf was super ontspannen, het voelde echt als een verwenmoment voor mezelf. De sfeer in de salon is warm, stijlvol en gezellig, waardoor het echt even voelt als een uitje in plaats van een afspraak. De eigenaresse is echt een topvrouw, zo vriendelijk, leuk en oprecht geïnteresseerd.",
+   "name": "Shelley",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/365/coverImage/n-oZrn8pl1erdgmjWW8MQeL-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/365/coverImage/n-oZrn8pl1erdgmjWW8MQeL-lg--opt",
+  "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDmXjZP18MQeL-lg--opt",
+  "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDmJVOyx8MQeL-lg--opt",
+  "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDmxEvGx8MQeL-lg--opt",
+  "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDmylXwL8MQeL-lg--opt",
+  "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDm5MWyL8MQeL-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/365/marketingImages/n-oZrn8pl1wDmXjZP18MQeL-lg--opt"
+}

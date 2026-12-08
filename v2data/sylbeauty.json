@@ -1,0 +1,55 @@
+{
+ "slug": "sylbeauty",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Sylbeauty%20Da%20Costastraat%202a%20Hoogeveen",
+ "maps_name": "Sylbeauty",
+ "maps_category": "Schoonheidssalon",
+ "address": "Da Costastraat 2a, 7901HE Hoogeveen",
+ "phone_maps": "06 18914440",
+ "rating": "4,9",
+ "rating_count": 182,
+ "reviews": [
+  {
+   "text": "Wat heb ik fijne gezichtsbehandeling en hoofd/ nek massage gehad!",
+   "name": "Reina",
+   "stars": 5
+  },
+  {
+   "text": "Sylvia heeft permanente wenkbrauwen en eyeliner bij mij aangebracht ik ben hier heel erg tevreden over. Verder krijg ik bindweefsel behandelingen die een mooi resultaat geven.. Verder ben ik heel erg tevreden over de overige behandelingen die door zowel Claudia als Sylvia gedaan worden.",
+   "name": "Hilda",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijke behandeling gehad, skin bomb. Echt een aanrader.",
+   "name": "Regien",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben al jaren bij Sylbeauty en ben zeer tevreden ze is kundig en geeft goed advies ik raad haar zeker aan",
+   "name": "Cilia",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben heel tevreden met alles, zowel mijn permanente wenkbrauwen, huid advies, behandeling en producten. De sfeer is persoonlijk, maar toch heel professioneel. Ik voel mij veilig en ben vol vertrouwen. Ga zo door. Groet Henriette Scholing",
+   "name": "henriette",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/479/coverImage/n-dx7W8zaXnXJ7zLBDbOQoV-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/479/coverImage/n-dx7W8zaXnXJ7zLBDbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaXnXpNza3QbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaXnXpnwVgnbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyaWOZmnNbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyNQmeVWGbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyNm1MkGDbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyNmdA6NebOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyNmxYPqGbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyNk43pPGbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyN22ROjJbOQoV-lg--opt",
+  "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaxyq31A51YbOQoV-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/479/marketingImages/n-dx7W8zaXnXpNza3QbOQoV-lg--opt"
+}

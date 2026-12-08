@@ -1,0 +1,51 @@
+{
+ "slug": "baan-saeng-sawang",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Baan%20Saeng%20Sawang%20Klarinetweg%2031%20Barendrecht",
+ "maps_name": "Baan Saeng Sawang",
+ "maps_category": "Massagesalon",
+ "address": "Klarinetweg 31, 2992 GG Barendrecht",
+ "phone_maps": "06 29255150",
+ "rating": "5",
+ "rating_count": 76,
+ "reviews": [
+  {
+   "text": "Wat een heerlijke duo massage gehad. Hele vriendelijke vrouwen en een leuke en nette salon. Ik kom zeker bij jullie terug",
+   "name": "patricia",
+   "stars": 5
+  },
+  {
+   "text": "Was voor mij de eerste keer en daar zal het niet bij blijven. Ontzettend vriendelijke ontvangst en de massage was heerlijk. Ik kijk nu al uit naar de volgende keer.",
+   "name": "Peter",
+   "stars": 5
+  },
+  {
+   "text": "Wow!!!! Wat een geweldige massage. Schone en gezellige kleine praktijk. De masseuse weet van wanten en is zeer kundig in haar vak! De rust die zij uitstraalt is erg prettig! Zeker de moeite waard en terugkomen? Zeker weten!!!",
+   "name": "R.",
+   "stars": 5
+  },
+  {
+   "text": "Heel goeie ontvangst, mooie ruimte en heerlijk ontspanning massage gehad.",
+   "name": "Jessica",
+   "stars": 5
+  },
+  {
+   "text": "Wat een fijne behandeling krijg je hier. De volgende afspraak is alweer geboekt!",
+   "name": "Anita",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1325/coverImage/n-6qDObxJy4AZmGaGm0Bag9-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1325/coverImage/n-6qDObxJy4AZmGaGm0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AxjWjEk0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AramLLk0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AAd3NjP0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AVPwl9m0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AGlwdJJ0Bag9-lg--opt",
+  "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4A5LgowN0Bag9-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1325/marketingImages/n-6qDObxJy4AxjWjEk0Bag9-lg--opt"
+}

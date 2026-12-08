@@ -1,0 +1,50 @@
+{
+ "slug": "sensitif-laser-clinic",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Sensitif%20Laser%20Clinic%20Koenenkade%208%20Amsterdam",
+ "maps_name": "Sensitif Laser Clinic",
+ "maps_category": "Schoonheidssalon",
+ "address": "Koenenkade 8, 1081 KH Amsterdam",
+ "phone_maps": "06 82690496",
+ "rating": "4,9",
+ "rating_count": 46,
+ "reviews": [
+  {
+   "text": "Prettige ontvangst, deskundige en geruststellende voorlichting, professionele uitstraling.",
+   "name": "Tim",
+   "stars": 5
+  },
+  {
+   "text": "Amazing experience, friendly, respectful, professional and insightful. Thank you",
+   "name": "Andreea",
+   "stars": 5
+  },
+  {
+   "text": "De behandeling was prettig.",
+   "name": "Sietse",
+   "stars": 5
+  },
+  {
+   "text": "Ontzettend kundige behandelaar met veel ervaring en uitstekend advies.",
+   "name": "Linda",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/680/coverImage/n-lR9385aOx7eWDnrz8OzXA-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/680/coverImage/n-lR9385aOx7eWDnrz8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aOx7expXYe8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aOx7eGzxxM8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aOx7eklw5X8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385akADw1GrLm8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385akADqzBnMj8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aN5JeW24pn8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aN5Je2pden8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aN5JOppV1D8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aN5JOmENXp8OzXA-lg--opt",
+  "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aNA5PJ3M9m8OzXA-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/680/marketingImages/n-lR9385aOx7expXYe8OzXA-lg--opt"
+}

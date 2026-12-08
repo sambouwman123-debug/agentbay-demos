@@ -1,0 +1,44 @@
+{
+ "slug": "estefania-esthetic",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Estefania%20Esthetic%20Waalsteeg%205%20Amsterdam",
+ "maps_name": "Estefania Esthetic",
+ "maps_category": "Schoonheidssalon",
+ "address": "Waalsteeg 5, 1011ER Amsterdam",
+ "phone_maps": "06 41971168",
+ "rating": "5",
+ "rating_count": 58,
+ "reviews": [
+  {
+   "text": "Heel goed",
+   "name": "Irma",
+   "stars": 5
+  },
+  {
+   "text": "Al jaren mijn vaste adres voor gezichtsbehandelingen en ontspanning. Wat deze salon zo bijzonder maakt, is de persoonlijke aandacht en oprechte betrokkenheid. Ze kennen mijn huid door en door en weten precies wat nodig is. Ik voel me hier altijd enorm welkom en ga iedere keer met een stralende huid naar huis 🥰",
+   "name": "Lady",
+   "stars": 5
+  },
+  {
+   "text": "Ik kan niet anders zeggen dat ik daar altijd heel tevreden ben. Ik kom hier nu iets langer dan een jaar. Mijn wimpers zien er altijd weer prachtig uit.",
+   "name": "Astrid",
+   "stars": 5
+  },
+  {
+   "text": "Super bedankt,  leuke damens .",
+   "name": "Sheira",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1161/coverImage/n-P4JL81ppm1RPR7L2bzwXk-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1161/coverImage/n-P4JL81ppm1RPR7L2bzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1161/marketingImages/n-P4JL81pwkQjYdz42bzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1161/marketingImages/n-P4JL81pwkQO2VdjvbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1161/marketingImages/n-P4JL81pwkQOjPZeXbzwXk-lg--opt",
+  "https://salonkee.cloud/nl/data/1161/marketingImages/n-P4JL81pwkQyBBEY3bzwXk-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1161/marketingImages/n-P4JL81pwkQjYdz42bzwXk-lg--opt"
+}

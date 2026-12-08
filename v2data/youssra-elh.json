@@ -1,0 +1,45 @@
+{
+ "slug": "youssra-elh",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=YH%20Beautysalon%20Beukenlaan%202%20Zundert",
+ "maps_name": "YH Beautysalon",
+ "maps_category": "Schoonheidssalon",
+ "address": "Beukenlaan 2, 4881 KD Zundert",
+ "phone_maps": "06 57581734",
+ "rating": "5",
+ "rating_count": 115,
+ "reviews": [
+  {
+   "text": "Kom al jaren bij Yousra en she is the best ❤️",
+   "name": "Hanane",
+   "stars": 5
+  },
+  {
+   "text": "Super lieve vrouw.. stelt je gerust en zorgt voor een fijne sfeer. \nHeel erg tevreden met de behandelingen. \nZeker een aanrader om naartoe te gaan.",
+   "name": "Hafsa",
+   "stars": 5
+  },
+  {
+   "text": "Top weer!!",
+   "name": "Dikra",
+   "stars": 5
+  },
+  {
+   "text": "Heel fijn geholpen door Youssra voor mijn gezichtsbehandeling. Ze legt alles stap voor stap uit en weet wat ze doet!",
+   "name": "Farah",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/474/coverImage/n-rmJ20LLjMeE9WEG20YPyz-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/474/coverImage/n-rmJ20LLjMeE9WEG20YPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYl3BmJPx0YPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYl3erPkA0YPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYl3dw9yG0YPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYl3w5anA0YPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYlMDg2vl0YPyz-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/474/marketingImages/n-rmJ20LLQYl3BmJPx0YPyz-lg--opt"
+}

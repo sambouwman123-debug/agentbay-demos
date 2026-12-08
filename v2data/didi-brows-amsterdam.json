@@ -1,0 +1,59 @@
+{
+ "slug": "didi-brows-amsterdam",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Didi%20Brows%20Amsterdam%20Kinkerstraat%2098H%20Amsterdam",
+ "maps_name": "Didi Brows Amsterdam",
+ "maps_category": "Schoonheidssalon",
+ "address": "Kinkerstraat 98H, 1053 EB Amsterdam",
+ "phone_maps": "06 11734626",
+ "rating": "5",
+ "rating_count": 122,
+ "reviews": [
+  {
+   "text": "Go to Didi every month for my eyebrow, always happy with the result. As I'm allergic for wax, she threads my eyebrows",
+   "name": "Anna",
+   "stars": 5
+  },
+  {
+   "text": "Super fijn geholpen en mooi resultaat",
+   "name": "Femke",
+   "stars": 5
+  },
+  {
+   "text": "Iedere keer weer heel tevreden, blij de deur uit",
+   "name": "Helena",
+   "stars": 5
+  },
+  {
+   "text": "Didi luistert goed naar je wensen en werkt snel en professioneel",
+   "name": "Marianne",
+   "stars": 5
+  },
+  {
+   "text": "Geweldig geholpen, mijn wenkbrauwen zien er goed uit.",
+   "name": "Esther",
+   "stars": 5
+  },
+  {
+   "text": "Geweldige persoonlijke en professionele ervaring voor brow tinting en threading. Heel blij mee!",
+   "name": "Leonie",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1214/coverImage/n-GDydKQM2mqGPOoEmKqz7v-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1214/coverImage/n-GDydKQM2mqGPOoEmKqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMLjYO4JOOXKqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3peMlo24Kqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3pXkxRDXKqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMLjMdY9VB4Kqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3pMRwvo2Kqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3px7lp26Kqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3Elr9namKqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp32GqAER6Kqz7v-lg--opt",
+  "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMp3EOm7xn9Kqz7v-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1214/marketingImages/n-GDydKQMLjYO4JOOXKqz7v-lg--opt"
+}
