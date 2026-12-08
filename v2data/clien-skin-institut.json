@@ -1,0 +1,50 @@
+{
+ "slug": "clien-skin-institut",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Clien%20Skin%20Strijpsestraat%20196%20Eindhoven",
+ "maps_name": "Clien Skin",
+ "maps_category": "Schoonheidssalon",
+ "address": "Strijpsestraat 196, 5616 GW Eindhoven",
+ "phone_maps": "06 43693689",
+ "rating": "5,0",
+ "rating_count": 103,
+ "reviews": [
+  {
+   "text": "Fijne behandeling gehad bij Eline! Ze is enorm kundig en geeft goede en waardevolle tips. Ik ga nergens anders meer naartoe!",
+   "name": "Bente",
+   "stars": 5
+  },
+  {
+   "text": "Altijd goede service! Eline neemt echt de tijd voor haar klanten. Ze gaat erg professioneel te werk.",
+   "name": "Milou",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al enkele jaren bij Clien Skin en Eline helpt mij altijd enorm goed! Voor advies kan ik op haar vertrouwen; met haar kennis en ervaring komt het beste resultaat naar boven.",
+   "name": "Maartje",
+   "stars": 5
+  },
+  {
+   "text": "Vandaag voor de eerste keer bij Eline geweest voor een gezichtsbehandeling. Heel kundig, fijne sfeer en heel gastvrij. Volgende afspraak staat gepland!",
+   "name": "Nadia",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijke gezichtsbehandeling gehad en mijn huid ziet er supermooi uit!",
+   "name": "Mira",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/450/coverImage/n-ryAobBkZk9DnkOJW8M4wd-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/450/coverImage/n-ryAobBkZk9DnkOJW8M4wd-sm--opt",
+  "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9L45plM8M4wd-sm--opt",
+  "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9MdNYD68M4wd-sm--opt",
+  "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9DwwR1W8M4wd-sm--opt",
+  "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9DvMPZx8M4wd-sm--opt",
+  "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9D157EY8M4wd-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/450/marketingImages/n-ryAobBkZk9L45plM8M4wd-sm--opt"
+}

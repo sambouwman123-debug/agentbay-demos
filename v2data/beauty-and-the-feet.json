@@ -1,0 +1,49 @@
+{
+ "slug": "beauty-and-the-feet",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Beauty%20and%20the%20Feet%20Croonstadtlaan%201G%20Mijdrecht",
+ "maps_name": "Beauty and the Feet",
+ "maps_category": "Schoonheidssalon",
+ "address": "Croonstadtlaan 1G, 3641 AL Mijdrecht",
+ "phone_maps": "06 53628294",
+ "rating": "4,9",
+ "rating_count": 154,
+ "reviews": [
+  {
+   "text": "Altijd fijn om met nette voeten de deur uit te gaan. Fijne sfeer en professionele behandeling.",
+   "name": "Annemarie",
+   "stars": 5
+  },
+  {
+   "text": "Weer heerlijk verwende voeten! Dank je wel.",
+   "name": "Bart",
+   "stars": 5
+  },
+  {
+   "text": "Altijd vrolijk, altijd een gezellig praatje.",
+   "name": "Joyce",
+   "stars": 5
+  },
+  {
+   "text": "Super, ben zeer tevreden.",
+   "name": "de Vries",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben altijd zeer tevreden.",
+   "name": "Hennie",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1384/coverImage/n-5MGq8YXQ675ZW742bDljL-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1384/coverImage/n-5MGq8YXQ675ZW742bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1384/marketingImages/n-5MGq8YXQ67pQVdpmbDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1384/marketingImages/n-5MGq8YXQ67EV1olebDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1384/marketingImages/n-5MGq8YXQ62NPa3G1bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1384/marketingImages/n-5MGq8YXQ62ek7VoXbDljL-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1384/marketingImages/n-5MGq8YXQ67pQVdpmbDljL-sm--opt"
+}

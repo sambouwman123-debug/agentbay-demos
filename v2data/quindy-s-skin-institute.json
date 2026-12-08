@@ -1,0 +1,50 @@
+{
+ "slug": "quindy-s-skin-institute",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Quindy%27s%20Skin%20Institute%20Steenweg%2040%20Helmond",
+ "maps_name": "Quindy's Skin Institute",
+ "maps_category": "Schoonheidssalon",
+ "address": "Steenweg 40, 5707 CH Helmond",
+ "phone_maps": "049 2700299",
+ "rating": "4,9",
+ "rating_count": 106,
+ "reviews": [
+  {
+   "text": "Fantastisch fijne massage gehad bij Myrthe! Heel fijn om bij jullie binnen te lopen, heerlijk sfeertje, super vriendelijk en een heerlijke behandeling. Wat wil je nog meer!",
+   "name": "Anouk",
+   "stars": 5
+  },
+  {
+   "text": "Prettige sfeer zodat je tijdens de behandeling écht kunt relaxen. Geen tijdsdruk en natuurlijk deskundig.",
+   "name": "Elvira",
+   "stars": 5
+  },
+  {
+   "text": "Prachtige salon met zeer lieve, deskundige medewerkers. Fijne sfeer.",
+   "name": "Marlie",
+   "stars": 5
+  },
+  {
+   "text": "Jessica is zo fijn! Een feestje om bij jullie te komen. Allemaal lieve meiden daar.",
+   "name": "Sabine",
+   "stars": 5
+  },
+  {
+   "text": "Vandaag de Winter Glow Peptide-behandeling gehad. Een geweldige ervaring! Voor herhaling vatbaar.",
+   "name": "Trees",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1111/coverImage/n-dQaqKGylRQYz43d58W1Xw-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1111/coverImage/n-dQaqKGylRQYz43d58W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAdgxLNE8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAorqjWX8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAgqxLBg8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAlDmzNE8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAkk7XVp8W1Xw-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1111/marketingImages/n-dQaqKGylmAdgxLNE8W1Xw-sm--opt"
+}

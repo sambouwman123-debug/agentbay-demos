@@ -244,6 +244,7 @@ def rating_of(c):
 
 def page(c, pg, title, body, prefix):
     intl='31'+c['phone'].replace(' ','')[1:] if c['phone'] else ''
+    wa_ok=bool(intl) and intl.startswith('316')
     nav=[('', 'Home'),('diensten/','Diensten'),('over-ons/','Over ons')]+([('afspraak/','Afspraak')] if c.get('book') else [])+[('contact/','Contact')]
     links=''.join(f'<a href="{prefix}{h or "./"}"{" aria-current=\"page\"" if h==pg else ""}>{t}</a>' for h,t in nav)
     drawer=''.join(f'<a href="{prefix}{h or "./"}">{t}</a>' for h,t in nav)
@@ -251,7 +252,7 @@ def page(c, pg, title, body, prefix):
     rt,rc=rating_of(c)
     foot_contact=''.join(x for x in [
         f'<li><a href="tel:+{intl}">{c["phone"]}</a></li>' if intl else '',
-        f'<li><a href="https://wa.me/{intl}" target="_blank" rel="noopener">WhatsApp</a></li>' if intl else '',
+        f'<li><a href="https://wa.me/{intl}" target="_blank" rel="noopener">WhatsApp</a></li>' if wa_ok else '',
         f'<li>{c["addr"][0]}<br>{c["addr"][1]}</li>' if c.get('addr') else f'<li>{c["place"]}</li>' if c.get('place') else '',
     ])
     desc=esc(strip(c['lead'])[:155])
@@ -269,7 +270,7 @@ def page(c, pg, title, body, prefix):
 <div><h4>Pagina’s</h4><ul>{''.join(f'<li><a href="{prefix}{h or "./"}">{t}</a></li>' for h,t in nav)}</ul></div>
 <div><h4>Contact</h4><ul>{foot_contact}</ul>{socials(c)}</div></div>
 <div class="wrap"><div class="legal"><span>© {c["name"]}{", "+c["place"] if c.get("place") else ""}</span><span>Website door AgentBay</span></div></div></footer>
-{f'<div class="mbar"><a class="btn light" href="tel:+{intl}">{PH}Bellen</a><a class="btn wa" href="https://wa.me/{intl}" target="_blank" rel="noopener">{WA}WhatsApp</a></div>' if intl else ''}
+{(f'<div class="mbar"><a class="btn light" href="tel:+{intl}">{PH}Bellen</a><a class="btn wa" href="https://wa.me/{intl}" target="_blank" rel="noopener">{WA}WhatsApp</a></div>' if wa_ok else (f'<div class="mbar"><a class="btn wa" style="flex:1" href="tel:+{intl}">{PH}Bel {c["phone"]}</a></div>' if intl else ''))}
 <script>
 document.querySelectorAll('form[data-wa]').forEach(f=>f.addEventListener('submit',e=>{{e.preventDefault();const v=n=>(f.elements[n]?.value||'').trim();const er=f.querySelector('.err');
 if(!v('naam')){{er.textContent='Vul je naam in.';f.elements.naam.focus();return}}er.textContent='';
@@ -314,11 +315,13 @@ def rating_block(c, prefix):
 
 def contact_block(c, prefix, page=False):
     intl='31'+c['phone'].replace(' ','')[1:] if c['phone'] else ''
+    wa_ok=bool(intl) and intl.startswith('316')
     opts=''.join(f'<option>{s["name"]}</option>' for s in c['services'])+'<option>Iets anders</option>'
     cards=''
     if intl:
         cards+=f'<a class="card" href="tel:+{intl}">{PH}<span><small>Bellen</small><b>{c["phone"]}</b></span></a>'
-        cards+=f'<a class="card" href="https://wa.me/{intl}" target="_blank" rel="noopener">{WA}<span><small>WhatsApp</small><b>Stuur een bericht</b></span></a>'
+        if wa_ok:
+            cards+=f'<a class="card" href="https://wa.me/{intl}" target="_blank" rel="noopener">{WA}<span><small>WhatsApp</small><b>Stuur een bericht</b></span></a>'
     S=c.get('socials') or {}
     if S.get('email'): cards+=f'<a class="card" href="mailto:{S["email"]}">{MAIL}<span><small>E-mail</small><b>{S["email"]}</b></span></a>'
     if S.get('instagram'): cards+=f'<a class="card" href="{S["instagram"]}" target="_blank" rel="noopener">{IG}<span><small>Instagram</small><b>Bekijk ons werk</b></span></a>'
@@ -326,10 +329,16 @@ def contact_block(c, prefix, page=False):
     if c.get('addr'):
         cards+=f'<a class="card" href="{c["maps"]}" target="_blank" rel="noopener">{PIN}<span><small>Adres</small><b>{c["addr"][0]}, {c["addr"][1]}</b></span></a>'
     h=f'<h1 style="font-size:clamp(38px,5.4vw,60px);line-height:1.05;margin:14px 0 16px">{c["form_h"]}</h1>' if page else f'<h2 style="font-size:clamp(32px,4.4vw,50px);line-height:1.06;margin:14px 0 16px">{c["form_h"]}</h2>'
-    return f'''<section class="s contact dark grain"><div class="wrap"><div><span class="eyebrow">{c["form_eyebrow"]}</span>{h}<p class="muted" style="font-size:18px">{c["form_p"]}</p><div class="cards">{cards}</div></div>
-<form data-wa novalidate><h3>Vertel kort wat je zoekt</h3><div class="two"><label>Naam *<input name="naam" autocomplete="name" required></label><label>Plaats<input name="plaats" autocomplete="address-level2"></label></div>
+    if wa_ok:
+        rightcol=f'''<form data-wa novalidate><h3>Vertel kort wat je zoekt</h3><div class="two"><label>Naam *<input name="naam" autocomplete="name" required></label><label>Plaats<input name="plaats" autocomplete="address-level2"></label></div>
 <label>{c["f_kind"]}<select name="soort">{opts}</select></label><label>Omschrijving<textarea name="tekst" placeholder="{esc(c["f_ph"])}"></textarea></label>
-<p class="err" role="alert"></p><button class="btn wa" type="submit">{WA}Verstuur via WhatsApp</button><p class="fine">{c["f_small"]}</p></form></div></section>'''
+<p class="err" role="alert"></p><button class="btn wa" type="submit">{WA}Verstuur via WhatsApp</button><p class="fine">{c["f_small"]}</p></form>'''
+    elif intl:
+        rightcol=f'''<div class="callcard"><h3>Direct een afspraak maken?</h3><p class="muted" style="font-size:17px;margin:8px 0 20px">Bel ons even — we helpen je graag verder en plannen meteen een moment dat jou uitkomt.</p><a class="btn wa" style="font-size:19px" href="tel:+{intl}">{PH}Bel {c["phone"]}</a><p class="fine" style="margin-top:14px">{c["f_small"]}</p></div>'''
+    else:
+        rightcol=''
+    return f'''<section class="s contact dark grain"><div class="wrap"><div><span class="eyebrow">{c["form_eyebrow"]}</span>{h}<p class="muted" style="font-size:18px">{c["form_p"]}</p><div class="cards">{cards}</div></div>
+{rightcol}</div></section>'''
 
 def area_block(c):
     if not c['area'] and not c.get('area_note'): return ''

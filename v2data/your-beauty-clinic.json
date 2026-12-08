@@ -1,0 +1,45 @@
+{
+ "slug": "your-beauty-clinic",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Your%20Beauty%20Clinic%20Lankforst%201408%20Nijmegen",
+ "maps_name": "Your Beauty Clinic",
+ "maps_category": "Schoonheidssalon",
+ "address": "Lankforst 1408, 6538 JB Nijmegen",
+ "phone_maps": "06 49518047",
+ "rating": "5,0",
+ "rating_count": 52,
+ "reviews": [
+  {
+   "text": "Zo fijn hier en gewoon iedere keer weer een top resultaat!",
+   "name": "Jantine",
+   "stars": 5
+  },
+  {
+   "text": "Mijn nagels zijn zo intens mooi geworden! Hele lieve dame die alle tijd en aandacht in je nagels steekt en ook nog eens super gezellig is.",
+   "name": "Selina",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben meer dan tevreden over het resultaat én over Asthik! Ze is een echte professional die alle tijd voor je neemt en zeer nauwkeurig te werk gaat.",
+   "name": "Naomi",
+   "stars": 5
+  },
+  {
+   "text": "Hele fijne en goede ervaring! Aardige vrouw en ik voelde me fijn daar. Zeker een aanrader!",
+   "name": "Marcia",
+   "stars": 5
+  },
+  {
+   "text": "Weer hele mooie wenkbrauwen! Goede service!",
+   "name": "Tamara",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/545/coverImage/n-ZnkM8dDkvYdgmAgy8LBpN-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/545/coverImage/n-ZnkM8dDkvYdgmAgy8LBpN-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/545/coverImage/n-ZnkM8dDkvYdgmAgy8LBpN-sm--opt"
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "dansend-op-wolken",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Dansend%20op%20Wolken%20Lisstraat%2084%20Spijkenisse",
+ "maps_name": "Dansend op Wolken",
+ "maps_category": "Schoonheidssalon",
+ "address": "Lisstraat 84, 3202 JL Spijkenisse",
+ "phone_maps": "06 45318204",
+ "rating": "4,8",
+ "rating_count": 193,
+ "reviews": [
+  {
+   "text": "Je voelt je altijd welkom, personeel aardig, gastvrij en professioneel. Natuurlijk weer een vervolgafspraak gemaakt.",
+   "name": "Ineke",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijk verzorgd, ik loop echt op wolken. De sfeer was rustig en ontspannen. Mijn voeten werden goed verzorgd.",
+   "name": "M.A",
+   "stars": 5
+  },
+  {
+   "text": "Gemoedelijke sfeer, vriendelijke dames, heerlijk geholpen. Ik kom er heel graag, iedere keer weer.",
+   "name": "Yvonne",
+   "stars": 5
+  },
+  {
+   "text": "Geweldig team. Goed advies en gezellige sfeer.",
+   "name": "Hananiah",
+   "stars": 5
+  },
+  {
+   "text": "Mooi op tijd en goed en vriendelijk geholpen.",
+   "name": "A.H.",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1252/coverImage/n-vdLr0JgOa24l5G1QK6EMz-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1252/coverImage/n-vdLr0JgOa24l5G1QK6EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOapywXlJMK6EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOapQLdDWPK6EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOap59J7vBK6EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOapRNAqqBK6EMz-sm--opt",
+  "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOap5M27gXK6EMz-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1252/marketingImages/n-vdLr0JgOapywXlJMK6EMz-sm--opt"
+}

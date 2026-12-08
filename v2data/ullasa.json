@@ -1,0 +1,50 @@
+{
+ "slug": "ullasa",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Ullasa%20Aalsterweg%2099a%20Eindhoven",
+ "maps_name": "Ullasa",
+ "maps_category": "Schoonheidssalon",
+ "address": "Aalsterweg 99a, 5615 CC Eindhoven",
+ "phone_maps": "040 3030650",
+ "rating": "5,0",
+ "rating_count": 98,
+ "reviews": [
+  {
+   "text": "Ullasa, een aanrader! De behandeling van Didi is professioneel en deskundig, de sfeer ontspannen en gastvrij. Je voelt je op je gemak en bent hier echt in goede handen.",
+   "name": "Suzanne",
+   "stars": 5
+  },
+  {
+   "text": "Weer genoten van een heerlijke behandeling. Professioneel, goede uitleg, rustgevend en een mooi eindresultaat.",
+   "name": "Yvon",
+   "stars": 5
+  },
+  {
+   "text": "Altijd fijn om bij Ullasa te komen! Didi en Jacky geven heerlijke behandelingen die echt bijdragen aan verbetering van de huid.",
+   "name": "Mieke",
+   "stars": 5
+  },
+  {
+   "text": "Skingym is niet alleen heerlijk ontspannend en houdt mijn huid stralend, het is ook nog eens heel gezellig. Bij Jacky en Didi ben je altijd in goede handen.",
+   "name": "Jeanne",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al jaren bij Didi. Dat zegt denk ik heel veel.",
+   "name": "Marjolein",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/291/coverImage/n-M7rD8nvlDqapZp7R8eNRA-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/291/coverImage/n-M7rD8nvlDqapZp7R8eNRA-sm--opt",
+  "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvQXJPa5M2r8eNRA-sm--opt",
+  "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvlDaoYw2L48eNRA-sm--opt",
+  "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvlD2A4d2JA8eNRA-sm--opt",
+  "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvlDaJ4BJBA8eNRA-sm--opt",
+  "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvlDaJVWn2Y8eNRA-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/291/marketingImages/n-M7rD8nvQXJPa5M2r8eNRA-sm--opt"
+}

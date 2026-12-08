@@ -1,0 +1,50 @@
+{
+ "slug": "hotspot-barbershop",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Hotspot%20Barbershop%20Terweeplein%2017%20Oegstgeest",
+ "maps_name": "Hotspot Barbershop",
+ "maps_category": "Barbershop",
+ "address": "Terweeplein 17, 2341 CZ Oegstgeest",
+ "phone_maps": "071 2070067",
+ "rating": "4,6",
+ "rating_count": 133,
+ "reviews": [
+  {
+   "text": "Mooie frisse zaak met moderne kappers die ook de wat oudere klanten met veel enthousiasme en deskundigheid knippen, voor een zeer redelijke prijs. Gewoon proberen en je zult tevreden zijn.",
+   "name": "Donald",
+   "stars": 5
+  },
+  {
+   "text": "Meestal wordt mijn zoontje door Kerim of Joop geknipt. Zij zorgen echt dat hij zich op zijn gemak voelt en het zit altijd goed. Wij blijven vaste klant.",
+   "name": "Patricia",
+   "stars": 5
+  },
+  {
+   "text": "Mijn man is prima geholpen door aardig personeel en goed geknipt!",
+   "name": "Tineke",
+   "stars": 5
+  },
+  {
+   "text": "Altijd goed en vriendelijk.",
+   "name": "Niek",
+   "stars": 5
+  },
+  {
+   "text": "Top resultaat en service.",
+   "name": "Marcel",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/330/coverImage/n-rmJ20LL4PEkZlE2R0YPyz-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/330/coverImage/n-rmJ20LL4PEkZlE2R0YPyz-sm--opt",
+  "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PEl4n5jQ0YPyz-sm--opt",
+  "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PE1kZ2aL0YPyz-sm--opt",
+  "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PE5NJoWl0YPyz-sm--opt",
+  "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PE1y9ODQ0YPyz-sm--opt",
+  "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PEewVxO40YPyz-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/330/marketingImages/n-rmJ20LL4PEl4n5jQ0YPyz-sm--opt"
+}

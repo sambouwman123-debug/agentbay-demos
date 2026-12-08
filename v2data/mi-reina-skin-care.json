@@ -1,0 +1,50 @@
+{
+ "slug": "mi-reina-skin-care",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Mi%20Reina%20Skin%20Care%20Raaigras%202%20Barendrecht",
+ "maps_name": "Mi Reina Skin Care",
+ "maps_category": "Schoonheidssalon",
+ "address": "Raaigras 2, 2992 VR Barendrecht",
+ "phone_maps": "06 43822265",
+ "rating": "4,9",
+ "rating_count": 58,
+ "reviews": [
+  {
+   "text": "Alles bijelkaar in 1 woord: fantastisch! Wat een lieve, aardige mensen. Ze stellen je op je gemak en je merkt dat ze een ster in hun vak zijn!",
+   "name": "Roos",
+   "stars": 5
+  },
+  {
+   "text": "Een vriendelijke masseur die kennis heeft van masseren en het lichaam. Neemt de tijd, past de massage waar nodig aan en legt uit wat hij doet.",
+   "name": "Miranda",
+   "stars": 5
+  },
+  {
+   "text": "Super fijn personeel met verstand van zaken, iemand die je lichaam binnen een paar minuten kent. Voor therapeutische massage verreweg de beste.",
+   "name": "Arjan",
+   "stars": 5
+  },
+  {
+   "text": "Vandaag een hele lichaamsmassage gehad. Het was geweldig en er werd duidelijk uitgelegd wat er gedaan werd. Zal zeker terugkeren.",
+   "name": "Minerva",
+   "stars": 5
+  },
+  {
+   "text": "Rensley is zeer professioneel en weet de pijnpunten goed te raken. Een erg goede massage!",
+   "name": "Celeste",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/288/coverImage/n-d7z60vxwz7QaBQJBbVYjL-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/288/coverImage/n-d7z60vxwz7QaBQJBbVYjL-sm--opt",
+  "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnO1aQ52ybVYjL-sm--opt",
+  "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnOajEGWnbVYjL-sm--opt",
+  "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnO1YkRJBbVYjL-sm--opt",
+  "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnO1j64DDbVYjL-sm--opt",
+  "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnOaeodzybVYjL-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/288/marketingImages/n-d7z60vxWnO1aQ52ybVYjL-sm--opt"
+}

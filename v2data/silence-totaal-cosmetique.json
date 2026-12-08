@@ -1,0 +1,50 @@
+{
+ "slug": "silence-totaal-cosmetique",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=SILENCE%20Lange%20Voren%2047%20Reusel",
+ "maps_name": "SILENCE",
+ "maps_category": "Schoonheidssalon",
+ "address": "Lange Voren 47, 5541 RS Reusel",
+ "phone_maps": "049 7644129",
+ "rating": "4,8",
+ "rating_count": 113,
+ "reviews": [
+  {
+   "text": "Zoals altijd (ik ben al jaren vaste klant) professioneel en een relaxte sfeer, fijne behandeling met advies op maat.",
+   "name": "Lieke",
+   "stars": 5
+  },
+  {
+   "text": "Goede sfeer, heerlijke gezichtsbehandeling, rustgevende muziek, een luisterend oor!",
+   "name": "Ans",
+   "stars": 5
+  },
+  {
+   "text": "Erg fijne salon. Ik voel me er erg op mijn gemak, ze nemen de tijd voor je, en ik ben altijd tevreden over het resultaat.",
+   "name": "Joyce",
+   "stars": 5
+  },
+  {
+   "text": "Relaxte sfeer met veel kennis en ervaring.",
+   "name": "Marjon",
+   "stars": 5
+  },
+  {
+   "text": "Heel fijn geholpen, goede uitleg.",
+   "name": "Dimphy",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1258/coverImage/n-GDydKQMOoxvPdVxBKqz7v-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1258/coverImage/n-GDydKQMOoxvPdVxBKqz7v-sm--opt",
+  "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQMOoxOaPnXBKqz7v-sm--opt",
+  "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQznxGJ1lqW2bqz7v-sm--opt",
+  "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQznxGzdJQG6bqz7v-sm--opt",
+  "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQznxGxV7DEebqz7v-sm--opt",
+  "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQznxG1qRM14bqz7v-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1258/marketingImages/n-GDydKQMOoxOaPnXBKqz7v-sm--opt"
+}
