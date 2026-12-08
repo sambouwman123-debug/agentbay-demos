@@ -1,0 +1,53 @@
+{
+ "slug": "he-kappers",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=H%26E%20Kappers%20Zandpad%202%20Middelharnis",
+ "maps_name": "H&E Kappers",
+ "maps_category": "Barbershop",
+ "address": "Zandpad 2, 3241 GX Middelharnis",
+ "phone_maps": "06 39394199",
+ "rating": "4,8",
+ "rating_count": 703,
+ "reviews": [
+  {
+   "text": "Prachtige kapsalon met fijn, vriendelijk en professioneel personeel!",
+   "name": "Miranda",
+   "stars": 5
+  },
+  {
+   "text": "Zoals iedere keer als ik hier kom grandioos, op tijd en prima werk geleverd. Altijd tijd voor een gezellig praatje tijdens het werk. In één woord geweldig.",
+   "name": "Johan",
+   "stars": 5
+  },
+  {
+   "text": "Super kappers, aardig en professioneel, ga zo door.",
+   "name": "Bram",
+   "stars": 5
+  },
+  {
+   "text": "Ik ga elke 6 weken naar hun, vriendelijk en spontaan, altijd tevreden naar buiten. Werken schoon en netjes, zeker aanrader.",
+   "name": "Melvin",
+   "stars": 5
+  },
+  {
+   "text": "Altijd prettige behandeling. Afspraak via de site is heel fijn.",
+   "name": "Jaap",
+   "stars": 5
+  },
+  {
+   "text": "Geweldige kapper. Snelle service. En ze knippen keurig.",
+   "name": "Willem",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/755/coverImage/n-deXW8rZpBQ6mBYlw8kZpY-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/755/coverImage/n-deXW8rZpBQ6mBYlw8kZpY-sm--opt",
+  "https://salonkee.cloud/nl/data/755/marketingImages/n-deXW8rZpBQxGDRwy8kZpY-sm--opt",
+  "https://salonkee.cloud/nl/data/755/marketingImages/n-deXW8rZpjrpJyVWj8kZpY-sm--opt",
+  "https://salonkee.cloud/nl/data/755/marketingImages/n-deXW8rZpjrp3wkMj8kZpY-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/755/marketingImages/n-deXW8rZpBQxGDRwy8kZpY-sm--opt"
+}

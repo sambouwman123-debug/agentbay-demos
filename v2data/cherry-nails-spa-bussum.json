@@ -1,0 +1,55 @@
+{
+ "slug": "cherry-nails-spa-bussum",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Cherry%20Nails%20Spa%20Veerstraat%2014%20Bussum",
+ "maps_name": "Cherry Nails Spa",
+ "maps_category": "Nagelstudio",
+ "address": "Veerstraat 14, 1404 CH Bussum",
+ "phone_maps": "06 42009066",
+ "rating": "4,9",
+ "rating_count": 501,
+ "reviews": [
+  {
+   "text": "Zoals altijd zijn mijn nagels, zowel van handen als voeten, weer perfect in shape! Het is er altijd gezellig, je voelt je meteen welkom en wordt met zoveel liefde en aandacht behandeld. Een fijne plek waar vakmanschap en gezelligheid samenkomen.",
+   "name": "Ingrid",
+   "stars": 5
+  },
+  {
+   "text": "Dit is echt een geweldige nagelstudio. Je wordt hier zó in de watten gelegd, gewoonweg heerlijk! En zoveel keuze in kleur en versieringen! Een heerlijk bakje koffie of thee erbij, gezelligheid en super vriendelijke medewerkers!",
+   "name": "Nathalie",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al jaren bij Cherry Nails en ga altijd heel tevreden en blij naar huis. De sfeer is goed en ze nemen de tijd voor de klanten.",
+   "name": "Roswitha",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al jaren bij deze gezellige familie. Ze zijn lief, betaalbaar, snel en het is altijd goed.",
+   "name": "Kelly",
+   "stars": 5
+  },
+  {
+   "text": "Altijd gezellig en een professioneel team! Je gaat altijd vrolijk en met schitterende nagels de deur uit.",
+   "name": "Saskia",
+   "stars": 5
+  },
+  {
+   "text": "Zoals altijd: goed, netjes, gezellig en huiselijk.",
+   "name": "Iwonna",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/697/coverImage/n-P9w3b3dXgz1OWp7l82Ae6-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/697/coverImage/n-P9w3b3dXgz1OWp7l82Ae6-sm--opt",
+  "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3d9wypVDPmL82Ae6-sm--opt",
+  "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3dO13NyAZaq82Ae6-sm--opt",
+  "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3dOaNrV7o5782Ae6-sm--opt",
+  "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3dO13N365zq82Ae6-sm--opt",
+  "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3dOa7OzOkEq82Ae6-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/697/marketingImages/n-P9w3b3d9wypVDPmL82Ae6-sm--opt"
+}

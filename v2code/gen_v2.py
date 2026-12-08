@@ -265,7 +265,7 @@ def page(c, pg, title, body, prefix):
 <nav class="nav" aria-label="Hoofdmenu">{links}{callbtn}<button class="burger" aria-label="Menu" aria-expanded="false" onclick="var d=document.getElementById('dr');d.classList.toggle('open');this.setAttribute('aria-expanded',d.classList.contains('open'))"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav></div></header>
 <div class="drawer" id="dr">{drawer}</div>
 <main>{body}</main>
-<footer><div class="wrap"><div><b>{c["name"]}</b><p>{esc(strip(c["lead"]))}</p>{f'<p style="margin-top:14px">{STAR.replace("<svg","<svg style=\"width:15px;height:15px;color:#f5b301;display:inline;vertical-align:-2px\"")} <strong style="color:#fff">{rt}</strong> {"uit "+rc+" reviews op Google" if rc else "op Google"}</p>' if rt else ''}</div>
+<footer><div class="wrap"><div><b>{c["name"]}</b><p>{esc(strip(c["lead"]))}</p>{f'<p style="margin-top:14px">{STAR.replace("<svg","<svg style=\"width:15px;height:15px;color:#f5b301;display:inline;vertical-align:-2px\"")} <strong style="color:#fff">{rt}</strong> {"uit "+rc+" reviews op "+c.get("rsrc","Google") if rc else "op "+c.get("rsrc","Google")}</p>' if rt else ''}</div>
 <div><h4>Pagina’s</h4><ul>{''.join(f'<li><a href="{prefix}{h or "./"}">{t}</a></li>' for h,t in nav)}</ul></div>
 <div><h4>Contact</h4><ul>{foot_contact}</ul>{socials(c)}</div></div>
 <div class="wrap"><div class="legal"><span>© {c["name"]}{", "+c["place"] if c.get("place") else ""}</span><span>Website door AgentBay</span></div></div></footer>
@@ -281,7 +281,7 @@ def stars(): return '<span class="stars">'+STAR*5+'</span>'
 
 def hero(c, prefix):
     rt,rc=rating_of(c)
-    chip=f'<a class="chip" href="{c["maps"]}" target="_blank" rel="noopener">{stars()}<b>{rt}</b><span>{(rc+" reviews op Google") if rc else "op Google"}</span></a>' if rt else ''
+    chip=f'<a class="chip" href="{c.get("reviews_url") or c["maps"]}" target="_blank" rel="noopener">{stars()}<b>{rt}</b><span>{(rc+" reviews op "+c.get("rsrc","Google")) if rc else "op "+c.get("rsrc","Google")}</span></a>' if rt else ''
     intl='31'+c['phone'].replace(' ','')[1:] if c['phone'] else ''
     tags=''.join(f'<span class="tag">{strip(t)}</span>' for t in c.get('tags',[])[:2])
     return f'''<section class="hero dark grain"><div class="wrap"><div><span class="eyebrow">{c["kick"]}</span><h1>{c["h1"]}</h1><p class="lead">{c["lead"]}</p>
@@ -299,7 +299,7 @@ def svc_cards(c, n=6):
         if s.get('price') or s.get('min'):
             meta='<div class="meta">'+(f'<span>{s["price"]}</span>' if s.get('price') else '')+(f'<span class="muted">{s["min"]} min</span>' if s.get('min') else '')+'</div>'
         q=s.get('quote')
-        qh=f'<blockquote class="sq">“{esc(q["text"])}”<cite>{esc(q["name"])} · Google-review</cite></blockquote>' if q else ''
+        qh=f'<blockquote class="sq">“{esc(q["text"])}”<cite>{esc(q["name"])} · {c.get("rsrc","Google")}-review</cite></blockquote>' if q else ''
         out+=f'<article class="svc"><span class="n">{i+1:02d}</span><h3>{s["name"]}</h3><p>{s["d"]}</p>{meta}{qh}</article>'
     return out
 
@@ -309,8 +309,8 @@ def steps(c, light=False):
 def rating_block(c, prefix):
     rt,rc=rating_of(c)
     if not rt: return ''
-    return f'''<section class="s rate"><div class="wrap"><div class="big">{rt}</div><div>{stars()}<h2>{(rc+" klanten") if rc else "Klanten"} beoordeelden {c["short"]} op Google.</h2><p class="muted" style="margin-top:10px">Lees zelf wat ze schrijven, of ervaar het met je eigen afspraak.</p></div>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn line" href="{c["maps"]}" target="_blank" rel="noopener">Lees de reviews</a><a class="btn pri" href="{prefix}contact/">{c["cta"]}</a></div></div></section>'''
+    return f'''<section class="s rate"><div class="wrap"><div class="big">{rt}</div><div>{stars()}<h2>{(rc+" klanten") if rc else "Klanten"} beoordeelden {c["short"]} op {c.get("rsrc","Google")}.</h2><p class="muted" style="margin-top:10px">Lees zelf wat ze schrijven, of ervaar het met je eigen afspraak.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn line" href="{c.get("reviews_url") or c["maps"]}" target="_blank" rel="noopener">Lees de reviews</a><a class="btn pri" href="{prefix}contact/">{c["cta"]}</a></div></div></section>'''
 
 def contact_block(c, prefix, page=False):
     intl='31'+c['phone'].replace(' ','')[1:] if c['phone'] else ''
@@ -341,22 +341,22 @@ def gallery(c):
     if not g: return ''
     few=' few' if len(g)<5 else ''
     tiles=''.join(f'<a href="{img(u,1600)}" target="_blank" rel="noopener"><img src="{img(u,800 if k==0 and not few else 600)}" alt="Foto van {esc(c["name"])}" loading="lazy"></a>' for k,u in enumerate(g[:9]))
-    src=c.get('gallery_src','Foto’s van Google Maps')
+    src=c.get('gallery_src','Foto’s van '+c.get('rsrc','Google'))
     return f'<section class="s" id="fotos"><div class="wrap"><div class="sh"><span class="eyebrow">{c.get("gallery_label","Foto’s")}</span><h2>{c.get("gallery_h","Een kijkje binnen.")}</h2></div><div class="gal{few}">{tiles}</div><p class="muted" style="font-size:13px;margin-top:14px">{src}</p></div></section>'
 
 def reviews(c, prefix):
     R=c.get('reviews') or []
     if not R: return rating_block(c,prefix)
     rt,rc=rating_of(c)
-    head=f'<div class="big" style="font-size:clamp(56px,7vw,84px)">{rt}</div><div>{stars()}<p class="muted">{("uit "+rc+" reviews op Google") if rc else "op Google"}</p></div>' if rt else ''
+    head=f'<div class="big" style="font-size:clamp(56px,7vw,84px)">{rt}</div><div>{stars()}<p class="muted">{("uit "+rc+" reviews op "+c.get("rsrc","Google")) if rc else "op "+c.get("rsrc","Google")}</p></div>' if rt else ''
     def card(r):
         if isinstance(r,dict): t,n,w,k=r['text'],r['name'],r.get('year',''),r.get('stars',5)
         else: t,n,w=r; k=5
         body='<br>'.join(esc(x) for x in t.split('\n') if x.strip())
-        return f'<figure class="rv"><div class="meta"><span class="stars" aria-label="{k} sterren">{STAR*k}</span><span class="g">Google</span></div><blockquote>“{body}”</blockquote><figcaption><b>{esc(n)}</b>{(" · "+esc(w)) if w else ""}</figcaption></figure>'
+        return f'<figure class="rv"><div class="meta"><span class="stars" aria-label="{k} sterren">{STAR*k}</span><span class="g">{c.get("rsrc","Google")}</span></div><blockquote>“{body}”</blockquote><figcaption><b>{esc(n)}</b>{(" · "+esc(w)) if w else ""}</figcaption></figure>'
     cards=''.join(card(r) for r in R[:6])
     h=c.get('reviews_h') or ('Wat klanten zelf schrijven.' if len(R)>1 else 'Wat een klant schreef.')
-    return f'''<section class="s" id="reviews" style="background:var(--alt)"><div class="wrap"><div class="sh"><span class="eyebrow">Reviews</span><h2>{h}</h2></div><div class="rvhead" style="display:flex;gap:18px;align-items:center;margin-bottom:30px">{head}</div><div class="rvs">{cards}</div><a class="more" href="{c["maps"]}" target="_blank" rel="noopener">Alle reviews op Google {ARROW}</a></div></section>'''
+    return f'''<section class="s" id="reviews" style="background:var(--alt)"><div class="wrap"><div class="sh"><span class="eyebrow">Reviews</span><h2>{h}</h2></div><div class="rvhead" style="display:flex;gap:18px;align-items:center;margin-bottom:30px">{head}</div><div class="rvs">{cards}</div><a class="more" href="{c.get("reviews_url") or c["maps"]}" target="_blank" rel="noopener">Alle reviews op {c.get("rsrc","Google")} {ARROW}</a></div></section>'''
 
 def hours_map(c, light=True):
     H=c.get('hours'); addr=c.get('addr')
@@ -397,7 +397,7 @@ def build(c, outdir):
         body+=f'''<section class="s about"><div class="wrap"><div><span class="eyebrow">{c["over_label"]}</span><h2>{c["quote"]}</h2></div><div><div class="txt">{c["about"]}</div>{stats}<a class="more" href="over-ons/">Meer over {c["short"]} {ARROW}</a></div></div></section>'''
     body+=f'''<section class="s" style="background:var(--surface);border-block:1px solid var(--line)"><div class="wrap"><div class="sh"><span class="eyebrow">{c["svc_label"]}</span><h2>{c["svc_h"]}</h2><p class="muted">{c["svc_p"]}</p></div><div class="svcwrap{' hasimg' if c.get('svc_photo') else ''}">{f'<img class="simg" src="{img(c["svc_photo"],1100)}" alt="Foto van {esc(c["name"])}" loading="lazy">' if c.get('svc_photo') else ''}<div class="svcs">{svc_cards(c)}</div></div><a class="more" href="diensten/">{c["svc_more"]} {ARROW}</a></div></section>'''
     rq=c.get('band_review')
-    if rq: body+=f'<section class="band rq grain"><div class="wrap"><blockquote>“{esc(rq["text"])}”</blockquote><small>{esc(rq["name"])} · Google-review</small></div></section>'
+    if rq: body+=f'<section class="band rq grain"><div class="wrap"><blockquote>“{esc(rq["text"])}”</blockquote><small>{esc(rq["name"])} · {c.get("rsrc","Google")}-review</small></div></section>'
     else: body+=f'<section class="band grain"><div class="wrap"><blockquote>“{strip(c["band"])}”</blockquote><small>{c["name"]}</small></div></section>'
     body+=gallery(c)
     wimg=f'<img class="wimg" src="{img(c["steps_photo"],900)}" alt="Foto van {esc(c["name"])}" loading="lazy">' if c.get('steps_photo') else ''

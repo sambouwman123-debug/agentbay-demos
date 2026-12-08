@@ -1,0 +1,53 @@
+{
+ "slug": "b-nails-spa",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=B%20Nails%20%26%20Spa%20Raadhuisplein%209D%20Zevenaar",
+ "maps_name": "B Nails & Spa",
+ "maps_category": "Nagelstudio",
+ "address": "Raadhuisplein 9D, 6901 GN Zevenaar",
+ "phone_maps": "06 26586899",
+ "rating": "4,7",
+ "rating_count": 613,
+ "reviews": [
+  {
+   "text": "Super tevreden! Alles wordt netjes en met veel zorg gedaan. Er wordt echt de tijd voor je genomen en er is ontzettend veel keuze uit mooie kleuren. Het personeel is superaardig en gezellig. Een hele fijne ervaring en absoluut een aanrader.",
+   "name": "Khaditja",
+   "stars": 5
+  },
+  {
+   "text": "Super fijne nagelstudio, ik ga nooit meer ergens anders naartoe. Alle dames werken erg secuur en snel. Er is altijd een fijne sfeer en het is een mooie salon!",
+   "name": "Kim",
+   "stars": 5
+  },
+  {
+   "text": "Bevalt me uitstekend, vriendelijk personeel. Ik kom er al 4 jaar en heb een vast personeelslid dat mijn nagels netjes en correct verzorgt.",
+   "name": "Thérèse",
+   "stars": 5
+  },
+  {
+   "text": "Ik ga altijd voor een pedicurebehandeling en word altijd perfect geholpen door Nancy. Ze is heel erg goed en bekwaam. Altijd blij met het eindresultaat.",
+   "name": "Simone",
+   "stars": 5
+  },
+  {
+   "text": "Hele sympathieke stylistes en een adequate behandeling. Ze doen het allemaal goed en zijn zeer ervaren. Chapeau!",
+   "name": "Suzy",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijke pedicurebehandeling gehad met mooi gelakte nagels. De medewerkster is altijd zeer vriendelijk en werkt erg fijn en secuur!",
+   "name": "Ciska",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/451/coverImage/n-qjxy86ZV7n5E6eyV8PkXJ-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/451/coverImage/n-qjxy86ZV7n5E6eyV8PkXJ-sm--opt",
+  "https://salonkee.cloud/nl/data/451/marketingImages/n-qjxy86ZgeG7EBXvo8PkXJ-sm--opt",
+  "https://salonkee.cloud/nl/data/451/marketingImages/n-qjxy86Zge3pWagER8PkXJ-sm--opt",
+  "https://salonkee.cloud/nl/data/451/marketingImages/n-qjxy86Zge3pxwgDe8PkXJ-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/451/marketingImages/n-qjxy86ZgeG7EBXvo8PkXJ-sm--opt"
+}

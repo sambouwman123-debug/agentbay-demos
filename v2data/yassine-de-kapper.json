@@ -1,0 +1,53 @@
+{
+ "slug": "yassine-de-kapper",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Yassine%20de%20Kapper%20Havenstraat%2033%20Schoonhoven",
+ "maps_name": "Yassine de Kapper",
+ "maps_category": "Barbershop",
+ "address": "Havenstraat 33, 2871 DX Schoonhoven",
+ "phone_maps": "06 17175116",
+ "rating": "4,9",
+ "rating_count": 239,
+ "reviews": [
+  {
+   "text": "Uitstekende kapper. Altijd vriendelijk.",
+   "name": "Ad",
+   "stars": 5
+  },
+  {
+   "text": "Mo, prima kapper, lekkere koffie en een gezellig praatje! Wat wil je nog meer.",
+   "name": "Rene",
+   "stars": 5
+  },
+  {
+   "text": "Goed reserveringssysteem, prettig en op tijd geholpen en netjes geknipt.",
+   "name": "Herman",
+   "stars": 5
+  },
+  {
+   "text": "En weer een prima knipbeurt en spontane ontvangst.",
+   "name": "Harry",
+   "stars": 5
+  },
+  {
+   "text": "Voor de 2de keer met mijn zoontje geweest. Vriendelijke service en mooi resultaat.",
+   "name": "Renee",
+   "stars": 5
+  },
+  {
+   "text": "Kwaliteit, elke keer weer.",
+   "name": "Adam",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1028/coverImage/n-mGAwbPxYBWgVg45kbXp54-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1028/coverImage/n-mGAwbPxYBWgVg45kbXp54-sm--opt",
+  "https://salonkee.cloud/nl/data/1028/marketingImages/n-mGAwbPxYBWor7PWJbXp54-sm--opt",
+  "https://salonkee.cloud/nl/data/1028/marketingImages/n-mGAwbPxYBWD7zWRpbXp54-sm--opt",
+  "https://salonkee.cloud/nl/data/1028/marketingImages/n-mGAwbPxkyN3VaakdbXp54-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1028/marketingImages/n-mGAwbPxYBWor7PWJbXp54-sm--opt"
+}

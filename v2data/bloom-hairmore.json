@@ -1,0 +1,55 @@
+{
+ "slug": "bloom-hairmore",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Bloom%20hair%26more%20Botermarkt%2057%20Uden",
+ "maps_name": "Bloom hair&more",
+ "maps_category": "Kapsalon",
+ "address": "Botermarkt 57, 5404 NV Uden",
+ "phone_maps": "06 82893704",
+ "rating": "4,9",
+ "rating_count": 211,
+ "reviews": [
+  {
+   "text": "Wat een heerlijke ervaring, de head spa. Je wordt helemaal in de watten gelegd. Echt een aanrader.",
+   "name": "Esther",
+   "stars": 5
+  },
+  {
+   "text": "Vandaag geweest voor een headspa-behandeling! Wauw, wat was dat geweldig! Ze nemen echt de tijd om je in de watten te leggen. Mijn haar is ook helemaal gedroogd en gestyled na de headspa. Alles super relaxed en geen haast.",
+   "name": "Mirjam",
+   "stars": 5
+  },
+  {
+   "text": "Fijne salon met gezellige sfeer, dames hebben veel ervaring en kunnen goed advies geven. Zowel nagels als kapsalon. Je hebt het gevoel dat er echt tijd voor je genomen wordt.",
+   "name": "danielle",
+   "stars": 5
+  },
+  {
+   "text": "Altijd gezellig in de salon! Deze keer voor een BIAB-behandeling. Vakkundig gezet door Sofie. Prachtig resultaat!",
+   "name": "Lia",
+   "stars": 5
+  },
+  {
+   "text": "Zoals altijd super relaxed, professioneel, gezellig en perfect eindresultaat.",
+   "name": "Patricia",
+   "stars": 5
+  },
+  {
+   "text": "Super salon! Ik ga altijd weer blij en tevreden naar buiten.",
+   "name": "Emmi",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/575/coverImage/n-GvOZKlzvkOk2rLnd813MR-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/575/coverImage/n-GvOZKlzvkOk2rLnd813MR-sm--opt",
+  "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzGNQw1yrpe813MR-sm--opt",
+  "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzGNQGy4mJv813MR-sm--opt",
+  "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzGNQGdoNQy813MR-sm--opt",
+  "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzGNQykvaXQ813MR-sm--opt",
+  "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzvkOpJjrld813MR-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/575/marketingImages/n-GvOZKlzGNQw1yrpe813MR-sm--opt"
+}

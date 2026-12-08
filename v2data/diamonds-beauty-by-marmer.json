@@ -1,0 +1,55 @@
+{
+ "slug": "diamonds-beauty-by-marmer",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Diamonds%20Beauty%20by%20Mamer%20Tolgaarde%203%20Wierden",
+ "maps_name": "Diamonds Beauty by Mamer",
+ "maps_category": "Schoonheidssalon",
+ "address": "Tolgaarde 3, 7642 EZ Wierden",
+ "phone_maps": "06 40068411",
+ "rating": "4,9",
+ "rating_count": 225,
+ "reviews": [
+  {
+   "text": "Ik vond dit een geweldige ervaring. Vriendelijke dame, die vooraf duidelijk uitlegde wat de bedoeling was. Ik kan iedereen deze ervaring aanbevelen!",
+   "name": "Joke",
+   "stars": 5
+  },
+  {
+   "text": "Een hele fijne massage gehad. Het was ontspannend maar hielp ook tegen de spanning die in mijn lijf zat. Dankjewel!",
+   "name": "Rosanne",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijke professionele massage gehad. Zeer tevreden.",
+   "name": "Regina",
+   "stars": 5
+  },
+  {
+   "text": "Het was een heerlijke ontspannende massage! Aanrader.",
+   "name": "Miranda",
+   "stars": 5
+  },
+  {
+   "text": "Heerlijk ontspannen sfeer en goede uitleg. Ik kom zeker een keer terug!",
+   "name": "Bionda",
+   "stars": 5
+  },
+  {
+   "text": "Professioneel, vriendelijk en behulpzaam.",
+   "name": "Betty",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1084/coverImage/n-5MGq8YXE779LrEx1bDljL-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1084/coverImage/n-5MGq8YXE779LrEx1bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQnoZGqAk1bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQno4yROY2bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQnozLZNR2bDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQnoOyXOmzbDljL-sm--opt",
+  "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQno5Ee571bDljL-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1084/marketingImages/n-5MGq8YXQnoZGqAk1bDljL-sm--opt"
+}

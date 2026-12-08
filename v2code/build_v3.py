@@ -12,7 +12,7 @@ import normalize, gen_v2
 MIN_COUNT = 3  # Google-score pas tonen vanaf 3 reviews
 MIN_RATING = 4.5  # lagere scores laten we weg (niet verzonnen, alleen niet getoond)
 CLAIM = re.compile(r'volger|volgen de|review|beoordeel|sterren|Trustoo|Treatwell|Telefoonboek|Stukadoorgids|Pedicure\.nl|Salonkee|Google|waarder|best bezochte|\b[1-9],\d\b|\b\d+ keer\b', re.I)
-SKIP = {'reviews','photo','gallery','maps','book','phone','hours','addr','tok','dark','fonts','alt','slug','cat','tags','trust','usps','proof','about_photo','socials','name','title','logo'}
+SKIP = {'reviews','photo','gallery','maps','book','phone','hours','addr','tok','dark','fonts','alt','slug','cat','tags','trust','usps','proof','about_photo','socials','name','title','logo','rsrc','reviews_url'}
 H1 = {
  'barbershop-yazan':'Strak geknipt <em>bij Yazan.</em>', 'mido-barbershop':'Precisie, rust <em>en een strakke coupe.</em>',
  'house-of-nofa':'Mooie nagels, <em>zeven dagen per week.</em>', 'barbershop-t-pleintje':'Strak geknipt <em>in Renkum.</em>',
@@ -58,7 +58,8 @@ def sanitize(c, d):
     spans = re.findall(r'<span>.*?</span>', c.get('proof', ''))
     spans = [x for x in spans if not CLAIM.search(gen_v2.strip(x))]
     if verified(d):
-        spans = [f"<span><b>{d['rating']}</b> uit {d['rating_count']} Google-reviews</span>"] + spans
+        _rsrc = d.get('rsrc', 'Google')
+        spans = [f"<span><b>{d['rating']}</b> uit {d['rating_count']} {_rsrc}-reviews</span>"] + spans
     c['proof'] = ''.join(spans[:3])
     c.pop('rating', None); c.pop('rating_count', None)
     return c
@@ -136,13 +137,14 @@ def overlay(c, d):
     c['maps'] = d['maps_url']
     if verified(d):
         c['g_rating'] = d['rating']; c['g_count'] = d['rating_count']
+        rsrc = d.get('rsrc', 'Google')
         rt = f"{d['rating']}"
         # trust: Google-score vooraan, oude score-items eruit
         tr = [t for t in c.get('trust', []) if not re.search(r'review|Google|Werkspot', gen_v2.strip(t[0]) + ' ' + gen_v2.strip(t[1]))
               and not re.fullmatch(r'[\d,]+', gen_v2.strip(t[0]))]
-        c['trust'] = [(rt, f"uit {d['rating_count']} Google-reviews")] + tr[:3]
-        us = [u for u in c.get('usps', []) if not re.search(r'review|Google', u[1]) and not re.fullmatch(r'[\d,]+', gen_v2.strip(u[0]))]
-        c['usps'] = [(rt, 'op Google'), (str(d['rating_count']), 'reviews')] + us[:2]
+        c['trust'] = [(rt, f"uit {d['rating_count']} {rsrc}-reviews")] + tr[:3]
+        us = [u for u in c.get('usps', []) if not re.search(r'review|Google|Salonkee', u[1]) and not re.fullmatch(r'[\d,]+', gen_v2.strip(u[0]))]
+        c['usps'] = [(rt, f'op {rsrc}'), (str(d['rating_count']), 'reviews')] + us[:2]
     else:
         c['no_rating'] = True
     if d.get('reviews'): c['reviews'] = d['reviews']; c = svc_quotes(c, d['reviews'])
@@ -182,7 +184,8 @@ def fetch(u, w):
     if not os.path.exists(fn) or os.path.getsize(fn) < 2000:
         for _ in range(3):
             try:
-                data = urllib.request.urlopen(urllib.request.Request(f'{base}=w{w}', headers={'User-Agent': 'Mozilla/5.0'}), timeout=30).read()
+                req_url = base if 'salonkee' in u else f'{base}=w{w}'
+                data = urllib.request.urlopen(urllib.request.Request(req_url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30).read()
                 if data[:2] == b'\xff\xd8' or data[:4] == b'\x89PNG' or data[:4] == b'RIFF':
                     open(fn, 'wb').write(data)
                     try:
@@ -197,10 +200,11 @@ def fetch(u, w):
 def localize(c):
     """Google-foto's downloaden en lokaal in de site zetten (images/pN.jpg) — zoals Richard."""
     urls = []
+    _dl = lambda u: bool(u) and ('googleusercontent' in u or 'salonkee' in u or u.startswith('/'))
     for k in IMG_KEYS:
-        if ('googleusercontent' in (c.get(k) or '') or (c.get(k) or '').startswith('/')) and c[k] not in urls: urls.append(c[k])
+        if _dl(c.get(k)) and c[k] not in urls: urls.append(c[k])
     for u in c.get('gallery') or []:
-        if ('googleusercontent' in u or u.startswith('/')) and u not in urls: urls.append(u)
+        if _dl(u) and u not in urls: urls.append(u)
     if not urls: return c, {}
     jobs = {}
     with cf.ThreadPoolExecutor(8) as ex:

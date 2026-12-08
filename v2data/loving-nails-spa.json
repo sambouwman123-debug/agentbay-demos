@@ -1,0 +1,55 @@
+{
+ "slug": "loving-nails-spa",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Loving%20Nails%20%26%20Spa%20Moerwijk%2038%20Breda",
+ "maps_name": "Loving Nails & Spa",
+ "maps_category": "Nagelstudio",
+ "address": "Moerwijk 38, 4826 HP Breda",
+ "phone_maps": "06 85414457",
+ "rating": "4,9",
+ "rating_count": 233,
+ "reviews": [
+  {
+   "text": "Altijd top, vaste plek!",
+   "name": "Vivianne",
+   "stars": 5
+  },
+  {
+   "text": "Lieve dames en goed werk. Blij met dit adresje voor mijn nagels.",
+   "name": "gina",
+   "stars": 5
+  },
+  {
+   "text": "Je krijgt hier waar voor je geld en je nagels zien er goed en verzorgd uit.",
+   "name": "Jessica",
+   "stars": 5
+  },
+  {
+   "text": "Kom er al een tijdje en ga altijd met een prachtig eindresultaat naar buiten.",
+   "name": "Karin",
+   "stars": 5
+  },
+  {
+   "text": "Altijd prima geholpen, nagels altijd prachtig, hele lieve vrouw.",
+   "name": "ans",
+   "stars": 5
+  },
+  {
+   "text": "Fantastisch mooie nagels!",
+   "name": "Saskia",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/478/coverImage/n-P2mWbRXQJE72dyYG0M3AZ-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/478/coverImage/n-P2mWbRXQJE72dyYG0M3AZ-sm--opt",
+  "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEAPy2qX0M3AZ-sm--opt",
+  "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEA6LddD0M3AZ-sm--opt",
+  "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEJo99pX0M3AZ-sm--opt",
+  "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEJ3kZzG0M3AZ-sm--opt",
+  "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEJ9mDP60M3AZ-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/478/marketingImages/n-P2mWbRXQJEAPy2qX0M3AZ-sm--opt"
+}

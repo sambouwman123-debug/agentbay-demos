@@ -1,0 +1,52 @@
+{
+ "slug": "lizzys-hairsalon",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-08",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Lizzy%27s%20Hairsalon%20Hoofdstraat%2071%20Veghel",
+ "maps_name": "Lizzy's Hairsalon",
+ "maps_category": "Kapsalon",
+ "address": "Hoofdstraat 71, 5461 JD Veghel",
+ "phone_maps": "06 22503443",
+ "rating": "4,9",
+ "rating_count": 153,
+ "reviews": [
+  {
+   "text": "Heel blij met de nieuwe coupe! Super fijn geholpen, lieve vrolijke mensen die goed meedenken én snel werken. Heerlijke koffie en thee, met één woord: superservice!",
+   "name": "Tessel",
+   "stars": 5
+  },
+  {
+   "text": "Top, Vivian heeft mijn haarkleur perfect aangepast!",
+   "name": "Judith",
+   "stars": 5
+  },
+  {
+   "text": "Mooie en nette kapsalon met vakkundige mensen.",
+   "name": "Hans",
+   "stars": 5
+  },
+  {
+   "text": "Wij komen regelmatig en graag hier. Nette entourage en zeer vriendelijk. Je krijgt waar voor je geld.",
+   "name": "Sjuul",
+   "stars": 5
+  },
+  {
+   "text": "Altijd heel tevreden als ik ben geweest. Leuke meiden en Berry natuurlijk, altijd een fijne sfeer.",
+   "name": "kim en fay",
+   "stars": 5
+  },
+  {
+   "text": "Altijd fijn. Luisteren naar wat je wil. Ben tevreden.",
+   "name": "maureen",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1056/coverImage/n-dQaqKGywBj15Bnnn8W1Xw-sm--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1056/coverImage/n-dQaqKGywBj15Bnnn8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1056/marketingImages/n-dQaqKGywBjEe9wlX8W1Xw-sm--opt",
+  "https://salonkee.cloud/nl/data/1056/marketingImages/n-dQaqKGywBjVwRn9X8W1Xw-sm--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1056/marketingImages/n-dQaqKGywBjEe9wlX8W1Xw-sm--opt"
+}
