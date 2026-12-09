@@ -1,0 +1,69 @@
+{
+ "slug": "barbershop-doetinchem",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Barbershop+Doetinchem+Surinamestraat+18+Doetinchem",
+ "maps_name": "Barbershop Doetinchem",
+ "maps_category": "Barbershop",
+ "address": "Surinamestraat 18, 7009 GD Doetinchem",
+ "phone_maps": "06 44573295",
+ "rating": "5,0",
+ "rating_count": 42,
+ "reviews": [
+  {
+   "text": "Beste kapper van Doetinchem. Goede prijzen en er word tijd voor je gemaakt, niet gehaast. Knipt precies naar wat je wilt en is uitstekend in het vak.",
+   "name": "Kay Kobus",
+   "stars": 5
+  },
+  {
+   "text": "Super leuke gast, laat me er nu al zo'n 15 jaar knippen. Geen enkele kapper in Doetinchem kan er tegenop.",
+   "name": "Sjaak",
+   "stars": 5
+  },
+  {
+   "text": "Top kapper! Zeker een aanrader.",
+   "name": "Saidi",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1599351431202-1e0f0137899a",
+ "gallery": [
+  "photo-1503951914875-452162b0f3f1",
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1605497788044-5a32c7078486",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1593702275687-f8b402bf1fb5"
+ ],
+ "about_photo": "photo-1503951914875-452162b0f3f1",
+ "hours": [
+  [
+   "Maandag",
+   "12:00–18:00"
+  ],
+  [
+   "Dinsdag",
+   "Gesloten"
+  ],
+  [
+   "Woensdag",
+   "10:00–18:00"
+  ],
+  [
+   "Donderdag",
+   "10:00–18:00"
+  ],
+  [
+   "Vrijdag",
+   "10:00–20:00"
+  ],
+  [
+   "Zaterdag",
+   "10:00–18:00"
+  ],
+  [
+   "Zondag",
+   "Gesloten"
+  ]
+ ]
+}
