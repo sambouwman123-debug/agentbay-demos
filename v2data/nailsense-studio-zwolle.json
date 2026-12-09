@@ -1,0 +1,68 @@
+{
+ "slug": "nailsense-studio-zwolle",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=NailSense%20Studio%20Burgemeester%20Roelenweg%2011%20Zwolle",
+ "maps_name": "NailSense Studio",
+ "maps_category": "Nagelstudio",
+ "address": "Burgemeester Roelenweg 11, 8021 EV Zwolle",
+ "phone_maps": "06 43758100",
+ "rating": "5,0",
+ "rating_count": 9,
+ "reviews": [
+  {
+   "text": "Zeer tevreden! Professionele en klantvriendelijke salon. De nagels zijn erg mooi geworden.",
+   "name": "Khwan",
+   "stars": 5
+  },
+  {
+   "text": "Wat een fijne plek! De nagellak blijft echt lang zitten, de kwaliteit is geweldig en alles is gewoon perfect. Ik ben heel blij met het resultaat en raad deze plek zeker aan!",
+   "name": "Nastya",
+   "stars": 5
+  },
+  {
+   "text": "Eerlijk gezegd is zij de beste nagelstyliste die je in Zwolle zult vinden! Ze is ongelooflijk getalenteerd en ervaren, en bovendien een ontzettend aardig en begripvol persoon. Voor het eerst ben ik echt blij met mijn nagels!",
+   "name": "Darya",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1519014816548-bf5fe059798b",
+ "gallery": [
+  "photo-1610992015762-45dca7fa3a85",
+  "photo-1604902396830-aca29e19b067",
+  "photo-1632345031435-8727f6897d53",
+  "photo-1607779097040-26e80aa78e66"
+ ],
+ "about_photo": "photo-1610992015762-45dca7fa3a85",
+ "hours": [
+  [
+   "Maandag",
+   "12:00–20:00"
+  ],
+  [
+   "Dinsdag",
+   "12:00–20:00"
+  ],
+  [
+   "Woensdag",
+   "12:00–20:00"
+  ],
+  [
+   "Donderdag",
+   "12:00–20:00"
+  ],
+  [
+   "Vrijdag",
+   "12:00–20:00"
+  ],
+  [
+   "Zaterdag",
+   "12:00–20:00"
+  ],
+  [
+   "Zondag",
+   "12:00–20:00"
+  ]
+ ]
+}

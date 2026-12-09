@@ -1,0 +1,68 @@
+{
+ "slug": "kanails-wageningen",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Kanails%20Bergstraat%2020%20Wageningen",
+ "maps_name": "Kanails",
+ "maps_category": "Nagelstudio",
+ "address": "Bergstraat 20, 6701 AD Wageningen",
+ "phone_maps": "06 42047425",
+ "rating": "4,9",
+ "rating_count": 133,
+ "reviews": [
+  {
+   "text": "Als ik meer sterren kon geven, zou ik dat doen! Ze zijn allemaal zó vriendelijk en ik heb hier heel ontspannen gezeten. Ik ben geholpen door Liana, heel vakkundig en precies. Ik voelde me geen nummertje, het was persoonlijk. Echt even een momentje voor jezelf!",
+   "name": "Dagmar",
+   "stars": 5
+  },
+  {
+   "text": "Ik laat mijn nagels doen bij specialist Liana en ben altijd super tevreden met het resultaat. Kanails is een hele goede salon en het belangrijkste voor mij is dat ze alle instrumenten steriliseren.",
+   "name": "Narine Karapetyan",
+   "stars": 5
+  },
+  {
+   "text": "Ik heb een hele fijne ervaring gehad bij Sherine, alles is professioneel.",
+   "name": "Nutan Heinsbroek",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1604902396830-aca29e19b067",
+ "gallery": [
+  "photo-1632345031435-8727f6897d53",
+  "photo-1604654894610-df63bc536371",
+  "photo-1610992015762-45dca7fa3a85",
+  "photo-1519014816548-bf5fe059798b"
+ ],
+ "about_photo": "photo-1632345031435-8727f6897d53",
+ "hours": [
+  [
+   "Maandag",
+   "Gesloten"
+  ],
+  [
+   "Dinsdag",
+   "10:00–19:00"
+  ],
+  [
+   "Woensdag",
+   "10:00–19:00"
+  ],
+  [
+   "Donderdag",
+   "10:00–19:00"
+  ],
+  [
+   "Vrijdag",
+   "10:00–19:00"
+  ],
+  [
+   "Zaterdag",
+   "12:00–17:00"
+  ],
+  [
+   "Zondag",
+   "Gesloten"
+  ]
+ ]
+}
