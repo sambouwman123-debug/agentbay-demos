@@ -1,0 +1,37 @@
+{
+ "slug": "the-curl-club",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Curl%20Club%20Zuiddijk%2055%20Zaandam",
+ "maps_name": "The Curl Club",
+ "maps_category": "Haarsalon",
+ "address": "Zuiddijk 55, 1501 CB Zaandam",
+ "phone_maps": "06 41909016",
+ "rating": "5",
+ "rating_count": 20,
+ "reviews": [
+  {
+   "text": "10/10! een mooie salon met professionele kapsters die elke keer weer mijn haar perfect in model krijgen",
+   "name": "Linda",
+   "stars": 5
+  },
+  {
+   "text": "Zeer lieve meid en blij met eindresultaat!",
+   "name": "Aiesha",
+   "stars": 5
+  },
+  {
+   "text": "Perfect!!! Was gezellig...Geen andere kapper voor mij.",
+   "name": "Angela",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1475/coverImage/n-JWl98qdEGg7nJYg3boARL-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1475/coverImage/n-JWl98qdEGg7nJYg3boARL-lg--opt",
+  "https://salonkee.cloud/nl/data/1475/marketingImages/n-JWl98qdEGg7qqdpRboARL-lg--opt",
+  "https://salonkee.cloud/nl/data/1475/marketingImages/n-JWl98qdEGg7ejLvpboARL-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1475/marketingImages/n-JWl98qdEGg7qqdpRboARL-lg--opt"
+}

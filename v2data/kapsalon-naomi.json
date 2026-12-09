@@ -1,0 +1,40 @@
+{
+ "slug": "kapsalon-naomi",
+ "status": "ok",
+ "rsrc": "Salonkee",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Kapsalon%20Naomi%20Tweede%20van%20der%20Helststraat%2025%20Amsterdam",
+ "maps_name": "Kapsalon Naomi",
+ "maps_category": "Haarsalon",
+ "address": "Tweede van der Helststraat 25, 1073 AG Amsterdam",
+ "phone_maps": "06 39313098",
+ "rating": "4,8",
+ "rating_count": 30,
+ "reviews": [
+  {
+   "text": "Naomi is veruit de beste en leukste kapper van Amsterdam! Kundig, professioneel en mega aardig. Ik ben bij kappers geweest van 3 tot 4 keer de prijs en alsnog komt Naomi wat mij betreft als winnares uit de bus! Keep on going Naomi!",
+   "name": "Maarten",
+   "stars": 5
+  },
+  {
+   "text": "Het zit weer top. Tot snel Naomi!",
+   "name": "Xander",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben blij met mijn kapsel. Naomi is vriendelijk, professioneel en prettig. Zij is het personeel.",
+   "name": "Louise",
+   "stars": 5
+  }
+ ],
+ "hero": "https://salonkee.cloud/nl/data/1530/coverImage/n-rmJ20LV2Oo65GW4AbYPyz-lg--opt",
+ "gallery": [
+  "https://salonkee.cloud/nl/data/1530/coverImage/n-rmJ20LV2Oo65GW4AbYPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2Oo23Jyz4bYPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2Oo2wDpkRbYPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2OEkW9plLbYPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2OE15NAlLbYPyz-lg--opt",
+  "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2OE1Nja2AbYPyz-lg--opt"
+ ],
+ "about_photo": "https://salonkee.cloud/nl/data/1530/marketingImages/n-rmJ20LV2Oo23Jyz4bYPyz-lg--opt"
+}
