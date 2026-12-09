@@ -1,0 +1,68 @@
+{
+ "slug": "the-nail-lounge-by-cindy",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Nail%20Lounge%20by%20Cindy%20Hanzeweg%2031%20Deventer",
+ "maps_name": "The Nail Lounge by Cindy",
+ "maps_category": "Nagelstudio",
+ "address": "Hanzeweg 31, 7418 AV Deventer",
+ "phone_maps": "06 16970237",
+ "rating": "5,0",
+ "rating_count": 10,
+ "reviews": [
+  {
+   "text": "Ik kom al jaren bij Cindy en ga elke keer weer met mooie nagels naar huis! Cindy is naast heel gezellig ook ontzettend kundig. Ze werkt snel maar ook heel secuur. Zeker een aanrader!",
+   "name": "Renee Klappe",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al een aantal jaren bij Cindy en ben meer dan tevreden. Mooie salon, gezellige sfeer, perfecte nagels en ook nog eens lekkere koffie. Wat wil je nog meer!",
+   "name": "Soraya Ahuluheluw",
+   "stars": 5
+  },
+  {
+   "text": "Ik kom al heel lang bij Cindy en ben altijd tevreden. Werkt vlot en ik heb altijd mooie nagels.",
+   "name": "Dorien Haverkamp",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1607779097040-26e80aa78e66",
+ "gallery": [
+  "photo-1519014816548-bf5fe059798b",
+  "photo-1610992015762-45dca7fa3a85",
+  "photo-1604654894610-df63bc536371",
+  "photo-1632345031435-8727f6897d53"
+ ],
+ "about_photo": "photo-1519014816548-bf5fe059798b",
+ "hours": [
+  [
+   "Maandag",
+   "09:00–17:00"
+  ],
+  [
+   "Dinsdag",
+   "09:00–17:00"
+  ],
+  [
+   "Woensdag",
+   "09:00–17:00"
+  ],
+  [
+   "Donderdag",
+   "09:00–17:00"
+  ],
+  [
+   "Vrijdag",
+   "09:00–13:00"
+  ],
+  [
+   "Zaterdag",
+   "Gesloten"
+  ],
+  [
+   "Zondag",
+   "Gesloten"
+  ]
+ ]
+}

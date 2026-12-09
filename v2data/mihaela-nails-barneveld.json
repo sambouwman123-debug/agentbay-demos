@@ -1,0 +1,68 @@
+{
+ "slug": "mihaela-nails-barneveld",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Mihaela%20Nails%20Wildzoom%20117%20Barneveld",
+ "maps_name": "Mihaela Nails",
+ "maps_category": "Nagelstudio",
+ "address": "Wildzoom 117, 3772 SP Barneveld",
+ "phone_maps": "06 33447201",
+ "rating": "5,0",
+ "rating_count": 16,
+ "reviews": [
+  {
+   "text": "Mihaela is een echte vakvrouw. Ze werkt zorgvuldig, hygiënisch en neemt de tijd. Mijn nagels zijn altijd prachtig verzorgd en blijven wekenlang mooi. Daarbij is ze ontzettend behulpzaam en voel ik me altijd welkom. Ik kan haar van harte aanbevelen!",
+   "name": "Saskia Nissen",
+   "stars": 5
+  },
+  {
+   "text": "Ze maakt zulke mooie nagels. Hier hoef ik thuis niks aan te passen, het is perfect. Ze denkt goed met je mee en je betaalt er niet de hoofdprijs voor. Zeker een aanrader!",
+   "name": "Ayla van Dijk",
+   "stars": 5
+  },
+  {
+   "text": "Ik ben heel blij met Mihaela. Mijn nagels zien er perfect uit en de service is uitstekend!",
+   "name": "Karen Kuil",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1604654894610-df63bc536371",
+ "gallery": [
+  "photo-1632345031435-8727f6897d53",
+  "photo-1610992015762-45dca7fa3a85",
+  "photo-1607779097040-26e80aa78e66",
+  "photo-1519014816548-bf5fe059798b"
+ ],
+ "about_photo": "photo-1632345031435-8727f6897d53",
+ "hours": [
+  [
+   "Maandag",
+   "09:00–20:00"
+  ],
+  [
+   "Dinsdag",
+   "09:00–20:00"
+  ],
+  [
+   "Woensdag",
+   "09:00–20:00"
+  ],
+  [
+   "Donderdag",
+   "09:00–20:00"
+  ],
+  [
+   "Vrijdag",
+   "09:00–20:00"
+  ],
+  [
+   "Zaterdag",
+   "09:00–20:00"
+  ],
+  [
+   "Zondag",
+   "09:00–20:00"
+  ]
+ ]
+}

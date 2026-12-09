@@ -1,0 +1,71 @@
+{
+ "slug": "lale-nails-deventer",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Lale%20Nails%20Arnhemstraat%205A%20Deventer",
+ "maps_name": "Lale Nails",
+ "maps_category": "Nagelstudio",
+ "address": "Arnhemstraat 5A, 7418 CL Deventer",
+ "phone_maps": "06 28399291",
+ "rating": "5,0",
+ "rating_count": 12,
+ "reviews": [
+  {
+   "text": "Vandaag voor een pedicure BIAB-behandeling bij Ivana geweest. Wat een onwijs lieve dame die haar werk zorgvuldig en professioneel verricht! Ze werkt erg schoon en vertelt bij bijna elke handeling wat ze gaat doen. Ik beveel haar zeker aan!",
+   "name": "Tugba",
+   "stars": 5
+  },
+  {
+   "text": "Ze werkt netjes en hygiënisch. Veel keuze qua kleuren en de sfeer is gezellig. Nagels zien er heel mooi uit!",
+   "name": "Karine Gruijters",
+   "stars": 5
+  },
+  {
+   "text": "Supernetjes, zelfs met mijn korte nagels geen dikke laag met BIAB. Ze luistert naar je wensen en geeft goede adviezen. Aanrader, Ivana!",
+   "name": "Miranda Kerkhof",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1610992015762-45dca7fa3a85",
+ "gallery": [
+  "photo-1604654894610-df63bc536371",
+  "photo-1632345031435-8727f6897d53",
+  "photo-1604902396830-aca29e19b067",
+  "photo-1607779097040-26e80aa78e66"
+ ],
+ "about_photo": "photo-1604654894610-df63bc536371",
+ "hours": [
+  [
+   "Maandag",
+   "09:00–20:00"
+  ],
+  [
+   "Dinsdag",
+   "09:00–20:00"
+  ],
+  [
+   "Woensdag",
+   "09:00–20:00"
+  ],
+  [
+   "Donderdag",
+   "09:00–20:00"
+  ],
+  [
+   "Vrijdag",
+   "09:00–20:00"
+  ],
+  [
+   "Zaterdag",
+   "09:00–20:00"
+  ],
+  [
+   "Zondag",
+   "Gesloten"
+  ]
+ ],
+ "socials": {
+  "instagram": "https://www.instagram.com/lalenailsdeventer"
+ }
+}

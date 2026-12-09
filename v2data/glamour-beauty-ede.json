@@ -1,0 +1,67 @@
+{
+ "slug": "glamour-beauty-ede",
+ "status": "ok",
+ "rsrc": "Google",
+ "checked": "2026-12-09",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Glamour%20Beauty%20Molenstraat%20204a%20Ede",
+ "maps_name": "Glamour Beauty",
+ "maps_category": "Haarsalon",
+ "address": "Molenstraat 204a, 6712 CX Ede",
+ "phone_maps": "06 42840455",
+ "rating": "5,0",
+ "rating_count": 26,
+ "reviews": [
+  {
+   "text": "Ik ben helemaal blij met mijn proteïnebehandeling! Mijn haar is niet alleen prachtig geknipt, maar voelt nu ook veel sterker en gezonder aan. Super tevreden met het resultaat en de service. Zeker een aanrader!",
+   "name": "Assia",
+   "stars": 5
+  },
+  {
+   "text": "Super tevreden met mijn proteïnebehandeling, een aantal weken geleden gedaan en het ziet er nog steeds goed uit!",
+   "name": "Maria de Fatima",
+   "stars": 5
+  },
+  {
+   "text": "Echt super tevreden met het resultaat en de service! Hele aardige vrouw en de hygiëne is ook echt top. Hier kom ik zeker terug!",
+   "name": "Hafsa Lalouch",
+   "stars": 5
+  }
+ ],
+ "hero": "photo-1521590832167-7bcbfaa6381f",
+ "gallery": [
+  "photo-1675599193990-33d71150902b",
+  "photo-1562322140-8baeececf3df",
+  "photo-1503951914875-452162b0f3f1"
+ ],
+ "about_photo": "photo-1675599193990-33d71150902b",
+ "hours": [
+  [
+   "Maandag",
+   "Gesloten"
+  ],
+  [
+   "Dinsdag",
+   "09:00–17:00"
+  ],
+  [
+   "Woensdag",
+   "Gesloten"
+  ],
+  [
+   "Donderdag",
+   "12:00–17:00"
+  ],
+  [
+   "Vrijdag",
+   "10:30–17:00"
+  ],
+  [
+   "Zaterdag",
+   "10:30–17:00"
+  ],
+  [
+   "Zondag",
+   "Gesloten"
+  ]
+ ]
+}
